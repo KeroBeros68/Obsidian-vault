@@ -141,6 +141,24 @@ list(range(1, 6))   # [1, 2, 3, 4, 5]
 
 ---
 
+## 🪤 Piège 11 — `strip(x)` retire des caractères, pas une sous-chaîne
+
+```python
+# ❌ On croit retirer le mot "template"
+"template.py".strip("template")   # '.py' → surprise !
+# strip a enlevé t, e, m, p, l, a un par un depuis les bords, pas le mot entier
+
+# ✅ Pour un préfixe/suffixe exact, removeprefix/removesuffix (Python 3.9+)
+"template.py".removeprefix("template")   # '.py'  — même résultat ici, mais pour la bonne raison
+"img_photo.png".removeprefix("img_")     # 'photo.png'
+"rapport.pdf".removesuffix(".pdf")       # 'rapport'
+```
+
+> [!warning] `strip` ne connaît que des caractères, jamais un mot entier
+> `strip("motif")` retire chaque caractère de l'ensemble `{m, o, t, i, f}` tant qu'il apparaît en bordure de la chaîne — pas la sous-chaîne `"motif"` elle-même. Le résultat semble parfois correct par coïncidence, ce qui rend le piège plus sournois. Voir [[Bases Python 09 — Méthodes de chaînes]].
+
+---
+
 ## Récapitulatif rapide
 
 | Piège | Solution |
@@ -155,3 +173,4 @@ list(range(1, 6))   # [1, 2, 3, 4, 5]
 | `except` trop large | Capturer le type précis |
 | Concaténation de chaînes | `"".join(liste)` |
 | `range` exclusif | `range(1, n+1)` pour inclure `n` |
+| `strip("mot")` sur une sous-chaîne | `removeprefix`/`removesuffix` pour un texte exact |

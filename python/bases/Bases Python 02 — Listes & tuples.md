@@ -21,9 +21,37 @@ l[:2]     # [10, 20]
 l[2:]     # [30, 40, 50]
 l[::2]    # [10, 30, 50] — un élément sur deux
 l[::-1]   # [50, 40, 30, 20, 10] — inversé
+
+l[2]      # 30 — un seul élément, pas une liste
+l[2:3]    # [30] — une liste d'un seul élément (le type change !)
+
+l[100]    # ❌ IndexError — un index hors limites lève une erreur
+l[100:200]  # ✅ [] — un slice hors limites ne lève jamais d'erreur, renvoie ce qu'il peut (ici rien)
 ```
 
 Le slicing retourne toujours une **copie**.
+
+> [!warning] Un index hors limites lève, un slice hors limites ne lève jamais
+> `l[100]` sur une liste de 5 éléments lève `IndexError`. `l[100:200]` sur cette même liste renvoie simplement `[]` — Python borne silencieusement `start` et `stop` aux limites réelles de la séquence plutôt que de lever une erreur. C'est pratique pour découper sans vérifier la longueur au préalable, mais ça peut aussi masquer un bug (un index mal calculé qui renvoie une liste vide au lieu de planter bruyamment).
+
+Ces mêmes règles de slicing (syntaxe, indices négatifs, hors limites) s'appliquent identiquement aux chaînes de caractères (voir [[Bases Python 01 — Variables & types primitifs]]) et aux tuples ci-dessous — c'est une seule mécanique, commune à toutes les séquences Python.
+
+## del et affectation par slice
+
+```python
+l = [10, 20, 30, 40, 50]
+
+del l[0]        # supprime l'élément à l'index 0 — [20, 30, 40, 50]
+del l[1:3]      # supprime une tranche entière — [20, 50]
+
+l = [10, 20, 30, 40, 50]
+l[1:3] = [21, 31]     # remplace une tranche — [10, 21, 31, 40, 50]
+l[2:2] = [25, 26]     # tranche vide → insertion sans rien remplacer — [10, 21, 25, 26, 31, 40, 50]
+l[1:3] = []           # tranche remplacée par rien → suppression, équivalent à del l[1:3]
+```
+
+> [!tip] `del` vs `.pop()` vs `.remove()`
+> `del l[i]` supprime par position sans rien retourner ; `l.pop(i)` supprime par position et **retourne** la valeur ; `l.remove(v)` supprime par **valeur** (la première occurrence trouvée). Les trois modifient la liste en place.
 
 ## Méthodes courantes
 
@@ -80,9 +108,21 @@ t = ()              # tuple vide
 t[0]                # 1 — indexation identique aux listes
 t[1:]               # (2, 3)
 len(t)              # 3
+
+tuple([1, 2, 3])    # (1, 2, 3) — depuis une liste
+tuple("abc")        # ('a', 'b', 'c') — depuis une chaîne, un caractère par élément
+
+(1, 2) + (3, 4)     # (1, 2, 3, 4) — concaténation, nouveau tuple
+(1, 2) * 3          # (1, 2, 1, 2, 1, 2) — répétition
+
+(1, 2, 3) == (1, 2, 3)   # True — égalité élément par élément
+(1, 2, 3) < (1, 3, 0)    # True — comparaison lexicographique : dès que 2 < 3, le reste ne compte plus
 ```
 
 Un tuple est **immuable** : on ne peut pas modifier, ajouter ou supprimer d'éléments après création.
+
+> [!info] Comparaison lexicographique
+> Comme pour les chaînes, Python compare deux tuples élément par élément dans l'ordre, et s'arrête à la première différence : `(1, 2, 3) < (1, 3, 0)` est vrai uniquement parce que `2 < 3` au deuxième élément — le troisième élément n'est jamais examiné.
 
 ## Tuples vs Listes
 
@@ -106,3 +146,6 @@ a, _, c = (1, 2, 3)         # _ pour ignorer une valeur
 
 > [!tip] Préférer les tuples pour les données constantes
 > Un tuple est plus rapide qu'une liste à créer et consomme moins de mémoire. Il communique l'intention : "ces données ne changent pas."
+
+> [!info] Nommer les champs d'un tuple
+> Accéder à un tuple par position (`point[0]`, `point[1]`) devient vite illisible dès qu'il a plus de deux ou trois champs. Voir [[Typing 08 — TypedDict & NamedTuple]] pour `NamedTuple`/`namedtuple`, qui donnent un nom à chaque champ tout en gardant l'immutabilité et l'accès par index.

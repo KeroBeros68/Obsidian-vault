@@ -58,7 +58,20 @@ s.strip()      # supprime espaces/newlines en début et fin
 s.replace("o", "0")  # "b0nj0ur"
 s.split("n")   # ["bo", "jour"]
 "jour" in s    # True
+s[::-1]        # "ruojnob" — inversée (le slicing marche aussi sur les chaînes, voir [[Bases Python 02 — Listes & tuples]])
 ```
+
+> [!tip] Vérifier un palindrome avec `[::-1]`
+> ```python
+> def est_palindrome(mot: str) -> bool:
+>     return mot == mot[::-1]
+>
+> est_palindrome("radar")   # True
+> est_palindrome("python")  # False
+> ```
+
+> [!info] Bien plus de méthodes disponibles
+> `upper`/`lower`/`strip`/`replace`/`split` ci-dessus ne sont qu'un aperçu — voir [[Bases Python 09 — Méthodes de chaînes]] pour la casse (`capitalize`, `title`), la recherche (`find`, `startswith`, `count`), `join`, les tests de contenu (`isdigit`, `isalpha`), et le piège classique de `strip()` qui retire des caractères, pas un mot.
 
 ## f-strings (Python 3.6+)
 
@@ -72,6 +85,9 @@ f"{pi:.2f}"                 # "3.14" — formatage
 f"{1000000:_}"              # "1_000_000" — séparateur milliers
 f"{valeur!r}"               # repr() de la valeur
 ```
+
+> [!info] Débogage, alignement, t-strings...
+> Voir [[Bases Python 10 — Formatage des chaînes (f-strings, format specs, t-strings)]] pour la syntaxe de débogage `{x=}`, l'alignement (`<`/`>`/`^`), le piège de l'évaluation immédiate (une f-string ne se réévalue jamais), et les t-strings de Python 3.14 (formatage différé et sûr, anti-injection).
 
 ## Nombres
 

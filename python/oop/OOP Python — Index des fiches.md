@@ -18,6 +18,8 @@
 
 - [[OOP Python 07 — Héritage multiple & MRO]]
 - [[OOP Python 08 — ABC & interfaces]]
+- [[OOP Python 09 — Dataclasses en détail]]
+- [[OOP Python 10 — Énumérations (Enum)]]
 
 ### Référence
 

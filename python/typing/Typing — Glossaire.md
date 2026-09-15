@@ -16,6 +16,7 @@
 |**runtime_checkable**|Décorateur qui permet `isinstance(obj, Protocol)`|
 |**TypedDict**|Dict avec des clés et types fixes — vérifié statiquement|
 |**NamedTuple**|Tuple avec des champs nommés et typés — immuable|
+|**collections.namedtuple**|Fabrique classique (sans types) de tuples nommés, antérieure à `typing.NamedTuple` — mêmes méthodes `_asdict()`/`_replace()` sous le capot|
 |**Callable**|Type d'une fonction : `Callable[[arg1, arg2], retour]`|
 |**Iterator[T]**|Objet avec `__iter__` et `__next__` — produit des T|
 |**Iterable[T]**|Objet avec `__iter__` — peut être parcouru|

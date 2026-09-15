@@ -27,5 +27,14 @@
 | **ABC** | Abstract Base Class (`abc.ABC`). Classe ne pouvant pas être instanciée directement — force l'implémentation dans les sous-classes. |
 | **`@abstractmethod`** | Déclare une méthode abstraite — les sous-classes doivent l'implémenter. |
 | **`Protocol`** | Définit un contrat structurel (duck typing formel) vérifié par les outils de type statique. |
-| **`@dataclass`** | Décorateur générant automatiquement `__init__`, `__repr__`, `__eq__` à partir des annotations. |
+| **`@dataclass`** | Décorateur générant automatiquement `__init__`, `__repr__`, `__eq__` à partir des annotations. Ne valide pas les types à l'exécution. |
+| **`field(default_factory=...)`** | Fournit un défaut mutable (liste, dict) à un champ de dataclass — appelé une fois par instance, contrairement à un défaut direct qui serait partagé et rejeté par Python (`ValueError`). |
+| **`__post_init__`** | Méthode d'une dataclass appelée automatiquement juste après le constructeur généré — sert à calculer un champ dérivé ou valider les données reçues. |
+| **`@dataclass(frozen=True)`** | Rend une dataclass immuable après construction — et par conséquent hachable, utilisable comme clé de dict ou élément de set. |
+| **`@dataclass(order=True)`** | Ajoute les opérateurs de comparaison (`<`, `<=`, `>`, `>=`) à une dataclass, comparant les champs dans leur ordre de déclaration. |
+| **`Enum`** | Classe de base pour une énumération : un ensemble fixe de membres nommés et constants, chacun unique en mémoire (singleton). |
+| **`auto()`** | Génère automatiquement une valeur entière croissante pour un membre d'énumération, quand la valeur exacte n'a pas de sens métier. |
+| **`@unique`** | Décorateur qui interdit deux membres d'une même énumération de partager une valeur — lève `ValueError` dès l'import si un doublon existe. |
+| **`IntEnum` / `StrEnum`** | Variantes d'`Enum` dont les membres sont respectivement des `int` ou des `str` à part entière — compatibles avec du code existant, au prix d'un typage plus lâche (comparaison directe aux valeurs brutes). |
+| **`Flag` / `IntFlag`** | Variantes d'`Enum` dont les membres se combinent par opérations sur les bits (`\|`, `&`) — pour représenter des ensembles d'options plutôt qu'une valeur unique. |
 | **composition** | Inclure un objet d'une autre classe comme attribut — alternative à l'héritage pour la réutilisation. |

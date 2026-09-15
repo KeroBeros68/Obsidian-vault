@@ -9,6 +9,8 @@
 - [[Bases Python 03 — Dictionnaires & ensembles]]
 - [[Bases Python 04 — Conditions & boucles]]
 - [[Bases Python 05 — Fonctions]]
+- [[Bases Python 09 — Méthodes de chaînes]]
+- [[Bases Python 10 — Formatage des chaînes (f-strings, format specs, t-strings)]]
 
 ### Intermédiaire
 

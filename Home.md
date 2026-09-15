@@ -4,6 +4,7 @@
 
 - [[Python — Home]]
 - [[C — Home]]
+- [[C++ — Home]] ← en construction
 
 ## Bases de données
 

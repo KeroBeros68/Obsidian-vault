@@ -136,6 +136,26 @@ Définir le setter si l'attribut doit être modifiable, ou documenter qu'il est 
 
 ---
 
+## 🪤 Piège 9 — IntEnum/IntFlag qui se compare silencieusement à un entier brut
+
+```python
+from enum import Enum, IntEnum
+
+class Statut(Enum):       # Enum classique
+    PUBLIE = 1
+
+class CodeHTTP(IntEnum):   # IntEnum
+    OK = 200
+
+Statut.PUBLIE == 1    # ❌ False, sans erreur — Enum protège des confusions
+CodeHTTP.OK == 200    # ✅ True, mais accepte aussi n'importe quel entier arrivé par erreur
+```
+
+> [!warning] IntEnum et IntFlag affaiblissent le typage en échange de la compatibilité numérique
+> Un `IntEnum` se compare sans broncher à n'importe quel entier — un code d'erreur mal calculé ou une constante d'un autre système peut passer une comparaison sans jamais avoir traversé le type `CodeHTTP`. Réserver `IntEnum`/`IntFlag` aux cas où la compatibilité numérique est réellement nécessaire (une API externe, un protocole) ; une `Enum` ou un `Flag` classique protège mieux par défaut. Voir [[OOP Python 10 — Énumérations (Enum)]].
+
+---
+
 ## Récapitulatif rapide
 
 | Piège | Solution |
@@ -146,3 +166,5 @@ Définir le setter si l'attribut doit être modifiable, ou documenter qu'il est 
 | `__eq__` sans `__hash__` | Définir `__hash__` ou utiliser `@dataclass(frozen=True)` |
 | `type()` au lieu de `isinstance` | Préférer `isinstance` |
 | `super()` absent dans un mixin | Appeler `super()` dans toute méthode de mixin |
+| Propriété sans setter | Définir le setter, ou documenter la lecture seule |
+| IntEnum/IntFlag vs entier brut | Réserver aux cas de compatibilité numérique réelle |

@@ -186,6 +186,9 @@ class Coordonnee:
     lon: float
 ```
 
+> [!info] Aller plus loin
+> Voir [[OOP Python 09 — Dataclasses en détail]] pour le piège des défauts mutables, `__post_init__`, `order=True`, `asdict`/`astuple`, `slots=True` (Python 3.10+), et le choix entre dataclass, `dict`, `NamedTuple` et Pydantic.
+
 ## Quand utiliser quoi
 
 | Besoin | Solution |

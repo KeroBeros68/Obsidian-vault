@@ -120,6 +120,18 @@ else:
     print("aucun break — boucle complète")  # s'affiche ici
 ```
 
+## pass — l'instruction qui ne fait rien
+
+```python
+if condition:
+    pass   # à implémenter plus tard — un bloc vide serait une erreur de syntaxe
+
+for x in liste:
+    pass   # boucle volontairement vide, par exemple pour juste épuiser un itérateur
+```
+
+`pass` sert de placeholder syntaxique là où Python exige un bloc indenté non vide — un corps de fonction, de classe ou de boucle qu'on écrira plus tard. Contrairement à `continue`, il ne saute rien : c'est un no-op pur.
+
 ## Itération sur un dict
 
 ```python
