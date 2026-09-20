@@ -22,12 +22,12 @@
 ### Bibliothèque standard
 
 - [[STL Conteneurs — Index des fiches]] ← ✅ terminé (7 fiches) — vector, map, set, string, itérateurs
-- [[STL Algorithmes — Index des fiches]] ← ✅ démarré — `<algorithm>`, lambdas, `std::function`
+- [[STL Algorithmes — Index des fiches]] ← ✅ terminé (6 fiches) — `<algorithm>`, lambdas, `std::function`
 
 ### Robustesse & évolutions du langage
 
-- [[Exceptions C++ — Index des fiches]] ← try/catch, RAII vs exceptions, noexcept
-- [[C++ Moderne — Index des fiches]] ← points forts C++11/14/17/20
+- [[Exceptions C++ — Index des fiches]] ← ✅ terminé (5 fiches) — try/catch, RAII vs exceptions, noexcept
+- [[C++ Moderne — Index des fiches]] ← ✅ démarré — points forts C++11/14/17/20
 
 ### Système *(plus tard)*
 
