@@ -22,6 +22,7 @@
 - [[tqdm — Index des fiches]]
 - [[AST Python — Index des fiches]]
 - [[fire — Index des fiches]]
+- [[Regex — Index des fiches]] ← expressions régulières, module `re` (compétence transverse, pas propre à Python)
 
 ### Frameworks
 

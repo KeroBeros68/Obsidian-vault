@@ -17,6 +17,7 @@
 
 - [[STL Conteneurs 06 — std::pair & std::tuple]]
 - [[STL Conteneurs 07 — Choisir le bon conteneur]]
+- [[STL Conteneurs 08 — Combiner des hachages (hash_combine)]]
 
 ### Référence
 

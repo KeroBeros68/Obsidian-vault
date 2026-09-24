@@ -59,7 +59,7 @@ Indispensable pour nettoyer une saisie utilisateur ou une ligne lue dans un fich
 ```
 
 > [!info] Remplacer par motif plutôt que par texte exact
-> `replace()` ne connaît que le texte exact. Pour remplacer selon un motif (une famille de textes plutôt qu'une chaîne précise), passer aux expressions régulières avec `re.sub` (voir [[Manques]] pour ce module non encore couvert).
+> `replace()` ne connaît que le texte exact. Pour remplacer selon un motif (une famille de textes plutôt qu'une chaîne précise), passer aux expressions régulières avec `re.sub` — voir [[Regex 03 — Le module re en Python]].
 
 ## Découper et assembler : split et join
 
@@ -119,6 +119,6 @@ Utile pour produire des sorties alignées (tableaux, identifiants) sans passer p
 
 ## Pour aller plus loin
 
-Le slicing des chaînes (`s[1:4]`, `s[::-1]`) est couvert dans [[Bases Python 02 — Listes & tuples]], qui présente la même mécanique pour toutes les séquences Python. Pour le formatage (f-strings), voir [[Bases Python 01 — Variables & types primitifs]].
+Le slicing des chaînes (`s[1:4]`, `s[::-1]`) est couvert dans [[Bases Python 02 — Listes & tuples]], qui présente la même mécanique pour toutes les séquences Python. Pour le formatage (f-strings), voir [[Bases Python 01 — Variables & types primitifs]]. Pour rechercher/remplacer selon un motif plutôt qu'un texte exact, voir [[Regex — Index des fiches]].
 
 Sources : [Manipuler les chaînes de caractères — Stéphane Robert](https://blog.stephane-robert.info/docs/developper/programmation/python/chaines/)

@@ -86,7 +86,7 @@ std::unordered_map<Point, std::string> carte;   // ❌ erreur de compilation —
 ```
 
 > [!info] `std::hash` doit être spécialisé pour un type utilisateur
-> `unordered_map` a besoin d'une fonction de hachage (`std::hash<Cle>`) et d'un test d'égalité (`operator==`) pour sa clé. Les types de base (`int`, `std::string`...) ont déjà une spécialisation fournie par la bibliothèque standard ; un type utilisateur comme `Point` nécessite de spécialiser `std::hash<Point>` explicitement (voir [[Templates C++ 03 — Spécialisation]]) avant de pouvoir servir de clé — hors du périmètre détaillé ici.
+> `unordered_map` a besoin d'une fonction de hachage (`std::hash<Cle>`) et d'un test d'égalité (`operator==`) pour sa clé. Les types de base (`int`, `std::string`...) ont déjà une spécialisation fournie par la bibliothèque standard ; un type utilisateur comme `Point` nécessite de spécialiser `std::hash<Point>` explicitement (voir [[Templates C++ 03 — Spécialisation]]) avant de pouvoir servir de clé — voir [[STL Conteneurs 08 — Combiner des hachages (hash_combine)]] pour la technique quand la clé a plusieurs champs.
 
 ## Quand choisir l'un ou l'autre
 

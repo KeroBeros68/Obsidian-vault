@@ -4,145 +4,164 @@
 
 Modules absents référencés dans des fiches existantes ou représentant une continuation naturelle des parcours couverts. Classés par impact sur la navigation et la compréhension.
 
-**État du vault au 2026-07-02 :** 357 fiches numérotées — Python (118), IA (111), Bash (9), C (38), Algo (39), SQL (12), Docker (8), Secrets (6), Probabilités (9), Math (7)
+**État du vault au 2026-09-24 :** 854 notes — Python (122 fiches), IA (139), DevOps (102), BDD (88), C++ (69), Algo (39), C (38), Math (16), Linux (5), Regex (3)
+
+> [!info] Mise à jour majeure
+> Le vault a beaucoup grossi depuis le dernier état des lieux (2026-07-02, 357 fiches) : domaine `cpp/` créé et achevé (69 fiches, 10 modules), domaine `linux/` démarré, domaine `bdd/` créé de toutes pièces, `devops/` étendu (documentation, transfert-fichiers, serveurs web), `ia/` fortement enrichi (LiteLLM, Ollama, PydanticAI, Qdrant, MCP, DSPy, constrained decoding...). Ce fichier a été entièrement revérifié par scan des liens morts et des mentions `[[Manques]]` réelles plutôt que remis à jour à la main.
 
 ---
 
-## Priorité 2 — Bloquants partiels
+## Priorité 2 — Liens morts actifs
 
-Ces modules créent des **liens morts actifs** dans des fiches existantes. Leur absence laisse des wikilinks cassés dans 2 index ou plus.
+Wikilinks qui pointent vers une note inexistante, présents dans au moins une fiche réelle (hors template et exemples de code).
 
 ### FastAPI
-- **Liens morts dans :** Typing — Index (`[[FastAPI — Index des fiches]]`) ; Pydantic — Index (`[[FastAPI — Index des fiches]]`) ; Docker — Index (`[[FastAPI — Index des fiches]]`)
-- **Mentions via `[[Manques]]` dans :** asyncio — Index ; Déco — Index
+- **Liens morts dans :** Docker — Index (`[[Docker — Index des fiches]]`) ; Pydantic — Index ; Typing — Annotations de type — Index des fiches
+- **Mentions via `[[Manques]]` dans :** asyncio — Index ; Déco — Index ; Secrets — Index (devops)
 - **Contenu attendu :** routing ASGI, path/query params, request body (Pydantic), réponses typées, middleware, dépendances (`Depends`), authentification JWT, `HTTPException`, background tasks, lifespan
-- **Parcours :** Typing → Pydantic → asyncio → **FastAPI** → SQLAlchemy
+- **Parcours :** Typing → Pydantic → asyncio → **FastAPI** → SQLAlchemy → Secrets (intégration dans une app déployée)
 
 ### SQLAlchemy
-- **Liens morts dans :** Pydantic — Index (`[[SQLAlchemy — Index des fiches]]`)
-- **Mentions via `[[Manques]]` dans :** SQL — Index
+- **Lien mort dans :** Pydantic — Index (`[[SQLAlchemy — Index des fiches]]`)
+- **Mentions via `[[Manques]]` dans :** SQL — Index (bdd) ; BDD — Home
 - **Contenu attendu :** modèles ORM (`DeclarativeBase`), sessions (`Session`, `AsyncSession`), requêtes (`select`, `where`, `join`), relations (`relationship`), migrations Alembic, intégration async
-- **Parcours :** Bases Python → OOP → **SQLAlchemy** → Pydantic 14 → FastAPI
+- **Parcours :** Bases Python → OOP → **SQLAlchemy** → Pydantic 14 (déjà couvre Pydantic+SQLAlchemy en aperçu) → FastAPI
+- **Note :** [[Pydantic 14 — Pydantic + SQLAlchemy ORM]] couvre déjà l'intégration cross-outil — seul le module SQLAlchemy autonome (ORM pur) manque encore.
 
----
-
-## Priorité 3 — Suite logique
-
-Ces modules ne créent pas de liens morts mais représentent des **continuations naturelles indispensables** des parcours couverts.
-
-### ML / scikit-learn
-- **Référencé dans :** Pandas 10 — Préparation ML (`train_test_split`, `StandardScaler`) ; Matplotlib & Seaborn 09 — Graphiques ML (`confusion_matrix`, `roc_curve`, `learning_curve`)
-- **Contenu attendu :** pipeline ML, preprocessing (`LabelEncoder`, `OneHotEncoder`, `StandardScaler`), `sklearn.model_selection`, `sklearn.metrics`, validation croisée, modèles classiques (régression, forêts, SVM, KNN)
-- **Parcours :** NumPy → Pandas → Algèbre linéaire → **ML/scikit-learn** → Deep Learning
-
-### Deep Learning / PyTorch
-- **Contexte :** grand vide dans le parcours IA — le vault couvre les fondamentaux LLM et le fine-tuning de modèles existants, mais pas la construction de réseaux de neurones. Pont nécessaire entre ML/scikit-learn et Fine-tuning FT 04 (LoRA/QLoRA)
-- **Contenu attendu :** tenseurs PyTorch, autograd, `nn.Module`, couches (`Linear`, `Conv2d`, `Embedding`), boucle d'entraînement, optimiseurs, DataLoader, GPU (`cuda`/`mps`), transfer learning
-- **Parcours :** ML/scikit-learn → **Deep Learning/PyTorch** → Fine-tuning FT 04-05
-
-### Programmation dynamique
-- **Contexte :** quatrième pilier algorithmique — Tri (13 fiches), Arbres (6 fiches) et Graphes (9 fiches) couverts, DP est le chaînon manquant pour compléter l'algorithmique classique
-- **Contenu attendu :** mémoïsation top-down, DP bottom-up, sous-problèmes chevauchants, optimal substructure ; problèmes classiques : sac à dos (0/1 et fractionnaire), LCS, edit distance, coin change, plus long chemin dans un DAG
-- **Parcours :** SD → Tri → Arbres → Graphes → **Programmation dynamique**
-
-### Flux dans les réseaux
-- **Lien mort dans :** Graphes — Index (`[[Manques]] ← Flux dans les réseaux (P3, non couvert)`)
-- **Contenu attendu :** flot maximum, coupe minimale (théorème max-flow min-cut), Ford-Fulkerson, Edmonds-Karp, Dinic, matching bipartite, applications (transport, planification)
-- **Parcours :** Graphes → SD → **Flux dans les réseaux**
-
-### LlamaIndex
-- **Contexte :** LangChain couvert (16 fiches dans `ia/langchain/`), LlamaIndex est le second framework RAG/agents majeur — plus orienté indexation de documents et requêtage de données structurées
-- **Contenu attendu :** `VectorStoreIndex`, `QueryEngine`, node parsers, retrievers, agents LlamaIndex, `RouterQueryEngine`, comparaison architecturale avec LangChain
-- **Parcours :** RAG → BM25S → LangChain → **LlamaIndex**
-
-### Letta (MemGPT)
-- **Contexte :** Mem0 est couvert en profondeur dans `ia/agents/Agents 04 — Mémoire et état.md` (config, `add`/`search`, persistance Qdrant) ; Letta est le second framework de mémoire d'agent cité par la source, mais seulement mentionné en un paragraphe — pas assez de contenu source pour justifier un module dédié sans fabriquer
-- **Mentions via `[[Manques]]` dans :** Agents 04 — Mémoire et état
-- **Contenu attendu :** gestion hiérarchique de la mémoire inspirée d'un OS (contexte actif vs archivé), auto-gestion par l'agent de ce qu'il garde/archive, comparaison pratique avec Mem0
-- **Parcours :** Agents 04 (Mem0) → **Letta**
-
-### smolagents, OpenAI Agents SDK
-- **Contexte :** LangGraph, CrewAI, AutoGen et désormais PydanticAI sont couverts (`ia/agents/` 07-09, `ia/pydanticai/`) ; ces deux frameworks complètent le panorama 2026 des agents Python cité par la source (blog.stephane-robert.info) mais n'ont pas de guide dédié fourni
-- **Mentions via `[[Manques]]` dans :** Agents — Index des fiches ; Agents 07 — LangChain et LangGraph (tableau panorama)
-- **Contenu attendu :** smolagents — agent qui écrit du code Python exécutable plutôt que du JSON, sandboxing ; OpenAI Agents SDK — SDK officiel OpenAI
-- **Parcours :** Agents 01-06 → Agents 07-09 → PydanticAI → **smolagents / OpenAI Agents SDK**
-
-### Chainlit
-- **Contexte :** aucune fiche du vault ne couvre l'exposition d'un agent derrière une interface de chat web — les modules Agents et LangChain s'arrêtent à la logique
-- **Mentions via `[[Manques]]` dans :** Agents — Index des fiches
-- **Contenu attendu :** interface de chat Python, séparation logique agent / interface (voir [[Agents 02 — Architecture d'un agent]]), authentification, streaming de la réponse
-- **Parcours :** Agents 01-07 → **Chainlit**
-
-### Makefile & build C
-- **Contexte :** Bases C 01 couvre `gcc` seul — tout projet C multi-fichier réel nécessite make ; absence bloquante pour Posix et Pthread (projets système)
-- **Contenu attendu :** règles explicites/implicites, variables (`CC`, `CFLAGS`, `LDFLAGS`, `LIBS`), phony targets, compilation séparée (`.o`), librairies statiques (`.a`) et dynamiques (`.so`)
-- **Parcours :** Bases C → **Makefile** → Posix → Pthread
-
-### I/O fichiers en C
-- **Contexte :** Bases 08 couvre `printf`/`scanf` (stdout/stdin) ; Posix 04 couvre les descripteurs bas niveau (`open`/`read`/`write`) — l'API `FILE*` standard C n'est couverte nulle part
-- **Contenu attendu :** `fopen`/`fclose`, `fread`/`fwrite`, `fgets`/`fputs`, `fprintf`/`fscanf`, `fseek`/`ftell`/`rewind`, `feof`/`ferror`, `FILE*` vs `int fd` — quand utiliser l'un ou l'autre
-- **Parcours :** Bases C → **I/O fichiers** → Posix 04
-
----
-
-## Priorité 4 — Suites avancées
-
-Modules référencés dans des index comme suites avancées, ou prérequis pour des domaines non encore entamés. Utiles mais non bloquants pour les parcours actuels.
+### Domaine Linux — modules hors Operations
+- **Liens morts dans :** [[Linux — Home]] uniquement (21 liens : toutes les sous-catégories du domaine sauf Operations, qui est terminé)
+- **Contexte :** [[Linux — Home]] présente une feuille de route complète en 5 sous-catégories (Fondamentaux, Exploitation, Maintenance, Sécurité, Dépannage) — seule **Opérations & SRE** (`linux/operations/`, 5 fiches + glossaire) est rédigée. Les 21 autres index de module listés (Découverte & Arborescence, Fichiers & Texte, Utilisateurs/Droits/Processus, Paquets & Réseau, Édition & Texte avancé, Transfert & Archivage, SSH, Processus & Sessions avancées, Observabilité, Gestion de paquets multi-distro, Systemd, Santé système, Stockage & Systèmes de fichiers, Journaux & Rotation, Réseau & Accès, Audit & Conformité, Durcissement Comptes & Privilèges, Permissions avancées & ACL, Firewall, Noyau & Démarrage sécurisé, Sécuriser les services, Audit système auditd, SELinux & AppArmor, Méthodologie de dépannage) restent des liens morts volontaires.
+- **Parcours :** voir directement [[Linux — Home]] pour le détail complet du plan et l'ordre recommandé.
 
 ### stdatomic C11
-- **Lien mort dans :** Posix — Index (`[[stdatomic — Index des fiches]]`) ; Pthread — Index (suite logique après mutex/spinlocks)
+- **Lien mort dans :** Posix — Index (`[[stdatomic — Index des fiches]]`)
+- **Mention via `[[Manques]]` dans :** — (plus mentionné dans Pthread — Index actuellement)
 - **Contenu attendu :** `_Atomic`, opérations atomiques (`atomic_fetch_add`, `atomic_compare_exchange_strong`), memory ordering (`seq_cst`, `relaxed`, `acquire/release`), CAS, lock-free data structures
 - **Parcours :** Pthread → **stdatomic** → Kernel Linux
+- **Note :** le domaine `cpp/concurrence/` couvre déjà `std::atomic` côté C++ ([[Concurrence C++ 04 — std::atomic]]) — l'équivalent C reste non couvert.
 
 ### Kernel Linux — Synchronisation
-- **Lien mort dans :** Posix — Index (`[[Kernel Linux — Synchronisation]]` comme suite avancée)
+- **Lien mort dans :** Posix — Index (`[[Kernel Linux — Synchronisation]]`)
 - **Contenu attendu :** `futex`, `clone(2)`, `epoll`, `io_uring`, namespaces, cgroups, appels système bas niveau — niveau programmation kernel/système
 - **Parcours :** Posix → Pthread → stdatomic → **Kernel Linux**
 
-### Calcul différentiel
-- **Contexte :** prérequis mathématique manquant pour comprendre le Deep Learning — backpropagation, gradient descent, optimisation
-- **Contenu attendu :** dérivées, règle de la chaîne, gradient, gradient descent, dérivées partielles, jacobien, hessien, optimisation convexe
-- **Parcours :** Algèbre linéaire → Probabilités → **Calcul différentiel** → Deep Learning
+---
+
+## Priorité 3 — Continuations logiques, réclamées par plusieurs fiches
+
+Pas de lien mort littéral, mais mentionnées via `[[Manques]]` dans plusieurs fiches indépendantes — signal fort d'un vrai manque ressenti à l'usage.
 
 ### Kubernetes
-- **Contexte :** suite naturelle de Docker — DevOps — Home et Docker — Index le référencent comme étape suivante. Tout déploiement d'app en production à l'échelle passe par Kubernetes
+- **Mentionné via `[[Manques]]` dans (7) :** DevOps — Home ; Docker — Index ; Secrets — Index ; Secrets 03 — Docker secrets & Compose ; Conteneurs — OCI ; Conteneurs — Moteurs ; Conteneurs — Généralités
 - **Contenu attendu :** pods, services, deployments, ConfigMap/Secret, PersistentVolume, Ingress, Helm, kubectl, namespaces, HorizontalPodAutoscaler
 - **Parcours :** Docker → **Kubernetes**
 
-### CI/CD (Pipelines DevOps)
-- **Contexte :** pont entre le développement local et la production — build automatisé, tests, push vers un registry, déploiement. Naturellement à cheval entre Docker et un futur module `devops/ci-cd/`
-- **Contenu attendu :** GitHub Actions, GitLab CI, concepts de pipeline (build → test → push → deploy), cache de build en CI, déclencheurs (push, PR, tag), artefacts, secrets CI
-- **Parcours :** Docker → Bash → **CI/CD** → Kubernetes
+### smolagents & OpenAI Agents SDK
+- **Mentionné via `[[Manques]]` dans (4) :** Agents — Index ; Agents 07 — LangChain et LangGraph (tableau panorama) ; Agents 10 — Sandboxing (×2, sandboxing smolagents cité en détail sans être couvert) ; MCP 06 — MCP et agents IA
+- **Contenu attendu :** smolagents — agent qui écrit du code Python exécutable plutôt que du JSON, `CodeAgent`, sandboxing (`executor_type` docker/e2b/modal) ; OpenAI Agents SDK — SDK officiel OpenAI
+- **Parcours :** Agents 01-10 → PydanticAI → **smolagents / OpenAI Agents SDK**
 
-### Monitoring & Observabilité
-- **Lien mort dans :** Cron — Index (suite logique, centralisation des logs au-delà de `journalctl`/MAILTO)
-- **Contexte :** au-delà de `docker logs` et `docker stats`, la supervision réelle d'applications conteneurisées en production nécessite une stack dédiée — mentionné en creux dans LLMOps et Docker
-- **Contenu attendu :** Prometheus + Grafana (métriques), ELK ou Loki (logs centralisés), alerting, dashboards, intégration dans Docker Compose et Kubernetes
-- **Parcours :** Docker → LLMOps → **Monitoring** → Kubernetes
+### CI/CD (Pipelines DevOps)
+- **Mentionné via `[[Manques]]` dans (2) :** DevOps — Home ; Secrets — Index
+- **Contenu attendu :** GitHub Actions, GitLab CI, pipeline (build → test → push → deploy), cache de build, déclencheurs, artefacts, secrets CI
+- **Parcours :** Docker → Secrets 05 (déjà couvre les secrets EN CI/CD) → **CI/CD** → Kubernetes
+
+### phpMyAdmin, pgAdmin, DBeaver
+- **Mentionné via `[[Manques]]` dans (3) :** BDD — Home ; Adminer — Index ; Adminer 06 — Adminer vs phpMyAdmin
+- **Contexte :** Adminer est couvert en détail (6 fiches) et comparé aux trois autres, jamais développés
+- **Parcours :** Adminer → **phpMyAdmin / pgAdmin / DBeaver**
+
+### vsftpd & ProFTPD
+- **Mentionné via `[[Manques]]` dans (3) :** DevOps — Home ; FTP — Index ; Pure-FTPd — Index
+- **Contexte :** Pure-FTPd est l'implémentation FTP couverte ; ce sont les deux autres serveurs FTP majeurs cités comme alternatives
+- **Parcours :** FTP (généralités) → Pure-FTPd → **vsftpd / ProFTPD**
+
+### PostgreSQL
+- **Mentionné via `[[Manques]]` dans (2) :** BDD — Home ; SQLite — Index
+- **Contexte :** SQLite est couvert, PostgreSQL cité comme alternative de migration par la source
+- **Parcours :** SQLite → **PostgreSQL** → SQLAlchemy
+
+### MongoDB
+- **Mentionné via `[[Manques]]` dans :** BDD — Home
+- **Contenu attendu :** base NoSQL orientée documents — aucune base non-relationnelle couverte pour l'instant dans `bdd/`
+- **Parcours :** BDD relationnelles → **MongoDB** (NoSQL)
+
+### Letta (MemGPT)
+- **Mentionné via `[[Manques]]` dans :** Agents 04 — Mémoire et état
+- **Contexte :** Mem0 couvert en profondeur (config, `add`/`search`, persistance Qdrant) ; Letta va plus loin (framework d'agents construit autour de la mémoire, gestion hiérarchique façon OS)
+- **Parcours :** Agents 04 (Mem0) → **Letta**
+
+### Chainlit
+- **Mentionné via `[[Manques]]` dans :** Agents — Index
+- **Contenu attendu :** interface de chat Python pour exposer un agent, séparation logique/interface, authentification, streaming
+- **Parcours :** Agents 01-10 → **Chainlit**
+
+### Flux dans les réseaux
+- **Mentionné via `[[Manques]]` dans :** Graphes — Index
+- **Contenu attendu :** flot maximum, coupe minimale, Ford-Fulkerson, Edmonds-Karp, Dinic, matching bipartite
+- **Parcours :** Graphes → **Flux dans les réseaux**
+
+### MySQL — Sécurisation avancée & sauvegarde/restauration complète
+- **Mentionné via `[[Manques]]` dans (3) :** MySQL 10 — Prise en main CLI ; MySQL 11 — Configuration ; MySQL — Pièges classiques (toutes citent un « guide Sécurisation » non existant)
+- **Contenu attendu :** TLS, rôles, moindre privilège, `mysqldump` avancé, `mysqlsh`, PITR via binlog — dimensionnement fin (buffer pool, connexions, slow query log) déjà partiellement couvert par MySQL 11
+- **Parcours :** MySQL 10-20 → **Sécurisation & Sauvegarde avancées**
+
+---
+
+## Priorité 4 — Mentions ponctuelles
+
+Guides annoncés par une source mais non couverts, cités dans une seule fiche — utiles mais non bloquants.
+
+| Module | Mentionné dans | Contenu attendu |
+|---|---|---|
+| **LlamaIndex** | Cité comparativement dans 15+ fiches `ia/rag`, `ia/langchain`, `ia/agents`, `ia/llmops` — jamais flaggé comme manque actif | Second framework RAG/agents, `VectorStoreIndex`, `QueryEngine`, orienté données |
+| **LiteLLM — suite avancée** | LiteLLM — Index ; LiteLLM 05 | Appels asynchrones, embeddings, routeur de production (fallbacks, caching, monitoring) |
+| **Ollama — intégration Python & dépannage** | Ollama — Index ; Ollama 05 | API REST/SDK, sorties structurées, tool calling, vision, comparatif backends (llama.cpp, vLLM, TGI) |
+| **RAG — Trafilatura & nettoyage texte** | RAG — Index | Extraction de contenu web en amont de l'indexation |
+| **Podman & containerd** | Conteneurs — Moteurs | Moteurs alternatifs à Docker, comparés mais non détaillés |
+| **Supply chain sécurité images Docker** | Conteneurs — OCI | Scan de vulnérabilités, SBOM, signatures d'images |
+| **`datetime` en Python** | Bases Python 10 | Création, arithmétique, fuseaux horaires |
+| **Makefile & build C** | Bash — Index (devops) | Règles, variables (`CC`/`CFLAGS`), phony targets, `.a`/`.so` |
+| **Programmation dynamique** | Home.md (parcours transversal, pas de lien mort actif) | Mémoïsation, bottom-up, sac à dos, LCS, edit distance |
+| **I/O fichiers en C (`FILE*`)** | Aucune mention active actuellement | `fopen`/`fclose`, `fread`/`fwrite`, `FILE*` vs `int fd` |
+| **Calcul différentiel** | Aucune mention active actuellement | Dérivées, gradient, jacobien — prérequis Deep Learning |
+| **ML / scikit-learn** | Aucune mention active actuellement (Pandas/Matplotlib ML antérieurs non re-vérifiés) | Pipeline ML, `sklearn.model_selection`/`metrics`, modèles classiques |
+| **Deep Learning / PyTorch** | Aucune mention active actuellement | Tenseurs, autograd, `nn.Module`, boucle d'entraînement |
+| **Simplex / Value / Worley noise** | Bruit Procédural — Index | Alternatives au bruit de Perlin, citées en aperçu dans [[Bruit Procédural 01 — Perlin Noise]] |
 
 ---
 
 ## Récapitulatif
 
-| Module                         | Priorité | Liens morts / Débloque                                       |
-| ------------------------------ | -------- | ------------------------------------------------------------ |
-| FastAPI                        | 🟠 P2    | 3 liens morts (Typing, Pydantic, Docker) + 2 via [[Manques]] |
-| SQLAlchemy                     | 🟠 P2    | 1 lien mort (Pydantic Index) + 1 via [[Manques]] (SQL)       |
-| ML / scikit-learn              | 🟡 P3    | Pandas 10, Matplotlib 09, pont vers Deep Learning            |
-| Deep Learning / PyTorch        | 🟡 P3    | pont ML → Fine-tuning, compréhension backprop                |
-| Programmation dynamique        | 🟡 P3    | 4e pilier algo après Tri + Arbres + Graphes                  |
-| Flux dans les réseaux          | 🟡 P3    | 1 lien mort (Graphes — Index), Ford-Fulkerson                |
-| LlamaIndex                     | 🟡 P3    | 2e framework RAG/agents, complément LangChain                |
-| Letta (MemGPT)                 | 🟡 P3    | mentionné via [[Manques]] (Agents 04), second framework mémoire |
-| smolagents / OpenAI Agents SDK | 🟡 P3    | mentionnés via [[Manques]] (Agents — Index, Agents 07)       |
-| Chainlit                       | 🟡 P3    | mentionné via [[Manques]] (Agents — Index), interface d'agent |
-| Makefile & build C             | 🟡 P3    | projets C multi-fichiers, prérequis Posix réel               |
-| I/O fichiers en C              | 🟡 P3    | gap Bases 08 → Posix 04, API `FILE*`                         |
-| stdatomic C11                  | 🔵 P4    | 2 liens morts (Posix, Pthread), lock-free                    |
-| Kernel Linux — Synchronisation | 🔵 P4    | 1 lien mort (Posix — Index), bas niveau système              |
-| Calcul différentiel            | 🔵 P4    | prérequis backprop / Deep Learning                           |
-| Kubernetes                     | 🔵 P4    | suite Docker, déploiement à l'échelle                        |
-| CI/CD (Pipelines DevOps)       | 🔵 P4    | build/test/push/deploy automatisé, pont Docker → Kubernetes  |
-| Monitoring & Observabilité     | 🔵 P4    | 1 lien mort (Cron — Index), Prometheus/Grafana/ELK, supervision conteneurs et LLM |
-
-https://claude.ai/code/artifact/b6e14aa4-1139-48e1-9046-9ea03913d5f3?via=auto_preview
+| Module | Priorité | Signal |
+|---|---|---|
+| FastAPI | 🟠 P2 | 3 liens morts + 3 mentions |
+| SQLAlchemy | 🟠 P2 | 1 lien mort + 2 mentions |
+| Domaine Linux (hors Operations) | 🟠 P2 | 21 liens morts (Linux — Home) |
+| stdatomic C11 | 🟠 P2 | 1 lien mort |
+| Kernel Linux — Synchronisation | 🟠 P2 | 1 lien mort |
+| Kubernetes | 🟡 P3 | 7 mentions |
+| smolagents / OpenAI Agents SDK | 🟡 P3 | 4 mentions |
+| CI/CD | 🟡 P3 | 2 mentions |
+| phpMyAdmin / pgAdmin / DBeaver | 🟡 P3 | 3 mentions |
+| vsftpd / ProFTPD | 🟡 P3 | 3 mentions |
+| PostgreSQL | 🟡 P3 | 2 mentions |
+| MongoDB | 🟡 P3 | 1 mention |
+| Letta (MemGPT) | 🟡 P3 | 1 mention |
+| Chainlit | 🟡 P3 | 1 mention |
+| Flux dans les réseaux | 🟡 P3 | 1 mention |
+| MySQL sécurisation & sauvegarde avancées | 🟡 P3 | 3 mentions (« guide Sécurisation ») |
+| LlamaIndex | 🔵 P4 | Cité 15+ fois, jamais flaggé comme manque |
+| LiteLLM suite avancée | 🔵 P4 | 2 mentions |
+| Ollama intégration Python | 🔵 P4 | 2 mentions |
+| RAG — Trafilatura | 🔵 P4 | 1 mention |
+| Podman & containerd | 🔵 P4 | 1 mention |
+| Supply chain sécurité Docker | 🔵 P4 | 1 mention |
+| `datetime` Python | 🔵 P4 | 1 mention |
+| Makefile & build C | 🔵 P4 | 1 mention |
+| Programmation dynamique | 🔵 P4 | Parcours Home.md uniquement |
+| I/O fichiers en C | 🔵 P4 | Aucune mention active |
+| Calcul différentiel | 🔵 P4 | Aucune mention active |
+| ML / scikit-learn | 🔵 P4 | Aucune mention active |
+| Deep Learning / PyTorch | 🔵 P4 | Aucune mention active |
+| Simplex / Value / Worley noise | 🔵 P4 | Cités en aperçu dans Bruit Procédural 01 |

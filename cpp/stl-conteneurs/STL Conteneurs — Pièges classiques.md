@@ -79,7 +79,21 @@ struct Point { int x, y; };
 std::unordered_map<Point, std::string> m;   // ❌ erreur de compilation
 ```
 
-Spécialiser `std::hash<Point>` — voir [[STL Conteneurs 04 — std::map & std::unordered_map]].
+Spécialiser `std::hash<Point>` — voir [[STL Conteneurs 04 — std::map & std::unordered_map]] et [[STL Conteneurs 08 — Combiner des hachages (hash_combine)]].
+
+---
+
+## 🪤 Piège 7bis — Combiner des hachages avec un simple XOR
+
+```cpp
+struct HashPoint {
+    size_t operator()(const Point& p) const {
+        return std::hash<int>{}(p.x) ^ std::hash<int>{}(p.y);   // ❌ Point{1,2} et Point{2,1} collisionnent
+    }
+};
+```
+
+Utiliser `hash_combine` plutôt qu'un XOR direct — voir [[STL Conteneurs 08 — Combiner des hachages (hash_combine)]].
 
 ---
 
@@ -115,5 +129,6 @@ std::list<int> l;   // "insertion au milieu, donc list est plus rapide"... pas n
 | `std::advance` recalculé à chaque itération | Avancer un seul itérateur au fil de la boucle |
 | `map[cle]` pour tester une présence | `find()`/`contains()` |
 | Clé utilisateur non hachable | Spécialiser `std::hash` |
+| Combiner des hachages avec un simple XOR | `hash_combine` |
 | Ordre supposé dans `unordered_*` | `map`/`set` si l'ordre compte |
 | `list` choisi sans mesure | Mesurer, sinon `vector` par défaut |
