@@ -4,10 +4,12 @@
 
 Modules absents référencés dans des fiches existantes ou représentant une continuation naturelle des parcours couverts. Classés par impact sur la navigation et la compréhension.
 
-**État du vault au 2026-09-24 :** 854 notes — Python (122 fiches), IA (139), DevOps (102), BDD (88), C++ (69), Algo (39), C (38), Math (16), Linux (5), Regex (3)
+**État du vault au 2026-09-26 :** 871 notes — Python (122 fiches), IA (139), DevOps (102), BDD (88), C++ (70), Algo (40), C (48), Math (16), Linux (5), Regex (3)
 
 > [!info] Mise à jour majeure
-> Le vault a beaucoup grossi depuis le dernier état des lieux (2026-07-02, 357 fiches) : domaine `cpp/` créé et achevé (69 fiches, 10 modules), domaine `linux/` démarré, domaine `bdd/` créé de toutes pièces, `devops/` étendu (documentation, transfert-fichiers, serveurs web), `ia/` fortement enrichi (LiteLLM, Ollama, PydanticAI, Qdrant, MCP, DSPy, constrained decoding...). Ce fichier a été entièrement revérifié par scan des liens morts et des mentions `[[Manques]]` réelles plutôt que remis à jour à la main.
+> Le vault a beaucoup grossi depuis le dernier état des lieux (2026-07-02, 357 fiches) : domaine `cpp/` créé et achevé (70 fiches, 10 modules dont [[STL Conteneurs 08 — Combiner des hachages (hash_combine)]] ajoutée après coup), domaine `linux/` démarré, domaine `bdd/` créé de toutes pièces, `devops/` étendu (documentation, transfert-fichiers, serveurs web), `ia/` fortement enrichi (LiteLLM, Ollama, PydanticAI, Qdrant, MCP, DSPy, constrained decoding...). Ce fichier a été entièrement revérifié par scan des liens morts et des mentions `[[Manques]]` réelles plutôt que remis à jour à la main.
+>
+> **Depuis la dernière mise à jour (2026-09-24) :** nouveau module [[Sockets — Index des fiches]] dans `c/` (10 fiches — socket(), TCP/UDP, IPv6, select/poll/epoll, non bloquant) ; nouveau domaine `algo/bruit-procedural/` ([[Bruit Procédural 01 — Perlin Noise]]) ; ajout de [[STL Conteneurs 08 — Combiner des hachages (hash_combine)]]. Aucun nouveau lien mort introduit par ces ajouts (vérifié par re-scan).
 
 ---
 
@@ -42,8 +44,9 @@ Wikilinks qui pointent vers une note inexistante, présents dans au moins une fi
 
 ### Kernel Linux — Synchronisation
 - **Lien mort dans :** Posix — Index (`[[Kernel Linux — Synchronisation]]`)
-- **Contenu attendu :** `futex`, `clone(2)`, `epoll`, `io_uring`, namespaces, cgroups, appels système bas niveau — niveau programmation kernel/système
+- **Contenu attendu :** `futex`, `clone(2)`, `io_uring`, namespaces, cgroups, appels système bas niveau — niveau programmation kernel/système
 - **Parcours :** Posix → Pthread → stdatomic → **Kernel Linux**
+- **Note :** `epoll` est désormais couvert côté sockets dans [[Sockets 09 — poll & epoll]] — ne pas dupliquer, seul un éventuel approfondissement bas niveau (au-delà de l'API epoll standard) resterait à couvrir ici.
 
 ---
 
