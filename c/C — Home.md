@@ -12,11 +12,12 @@
 
 - [[Posix — Index des fiches]]
 - [[Pthread — Index des fiches]]
+- [[Sockets — Index des fiches]]
 
 ## Parcours recommandés
 
 ```
-Bases → Pointeurs → Mémoire → Posix → Pthread
+Bases → Pointeurs → Mémoire → Posix → Pthread → Sockets
 ```
 
 ## Prérequis & suite
