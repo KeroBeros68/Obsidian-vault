@@ -110,6 +110,10 @@ Le vault suit plusieurs conventions simples :
 - langage toujours précisé dans les blocs de code
 - exemples volontairement courts, ciblés et utiles
 
+## 🛠️ Dossier d'outils
+
+Le vault contient un dossier `_outils/`, local et non versionné (absent de ce dépôt), qui rassemble les scripts de maintenance (ex. tri automatique des glossaires), le prompt de référence utilisé pour rédiger les fiches, et le suivi des audits structurels périodiques du vault. Ce dossier échappe volontairement à la convention triade/tags des fiches de contenu.
+
 ## 👥 Public visé
 
 Ce dépôt s’adresse :

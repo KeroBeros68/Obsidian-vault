@@ -2,7 +2,7 @@
 .trash/
 .obsidian/
 .gitignore
-GPO/
+_outils/
 .claude/
 CLAUDE.md
 .mypy_cache/
