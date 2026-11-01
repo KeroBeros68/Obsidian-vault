@@ -31,6 +31,7 @@
 - [[Mémoire — Index des fiches]] ← prérequis : malloc/free, pile vs heap
 - [[Pthread — Index des fiches]] ← suite directe : threads dans un processus POSIX
 - [[Sockets — Index des fiches]] ← suite directe : un socket est un descripteur de fichier, voir [[Posix 04 — Descripteurs de fichiers]]
+- [[Concurrence C++ 07 — Signaux & std::signal]] ← équivalent C++ : `std::signal`, RAII et signaux, pattern `signalfd`
 - [[stdatomic — Index des fiches]] ← suite : opérations atomiques C11
 - [[Kernel Linux — Synchronisation]] ← suite avancée : `futex`, `clone(2)`, appels système bas niveau
 - [[C — Home]] ← retour module C

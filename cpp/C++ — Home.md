@@ -28,7 +28,7 @@
 
 ### Système
 
-- [[Concurrence C++ — Index des fiches]] ← (6 fiches) — std::thread, mutex, future/promise — à mettre en regard de [[Pthread — Index des fiches]] (C)
+- [[Concurrence C++ — Index des fiches]] ← (7 fiches) — std::thread, mutex, future/promise, signaux — à mettre en regard de [[Pthread — Index des fiches]] et [[Posix — Index des fiches]] (C)
 
 ## Parcours recommandé
 

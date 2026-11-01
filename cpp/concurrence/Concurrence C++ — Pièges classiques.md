@@ -115,6 +115,45 @@ if (pret) { /* ... */ }   // ❌ peut s'exécuter après un réveil intempestif,
 
 ---
 
+## 🪤 Piège 11 — Supposer que RAII nettoie après un signal
+
+```cpp
+void f() {
+    std::lock_guard<std::mutex> verrou(mtx);
+    // ... un SIGSEGV survient ici, le processus se termine ...
+}   // ❌ ~lock_guard() ne s'exécute jamais — pas de déroulement de pile sur un signal
+```
+
+Un signal ne déroule pas la pile comme une exception — voir [[Concurrence C++ 07 — Signaux & std::signal]].
+
+---
+
+## 🪤 Piège 12 — `std::atomic` non lock-free utilisé dans un handler
+
+```cpp
+std::atomic<GrosseStructure> valeur;   // ⚠️ probablement pas lock-free
+
+void handler(int sig) {
+    valeur.store(x);   // ❌ risque d'interblocage si le signal interrompt un thread qui tient déjà le verrou interne
+}
+```
+
+Vérifier `is_lock_free()`, ou utiliser `sig_atomic_t` — voir [[Concurrence C++ 07 — Signaux & std::signal]].
+
+---
+
+## 🪤 Piège 13 — Lever une exception depuis un handler de signal
+
+```cpp
+void handler(int sig) {
+    throw std::runtime_error("x");   // ❌ comportement indéterminé pour un signal synchrone
+}
+```
+
+Voir [[Concurrence C++ 07 — Signaux & std::signal]].
+
+---
+
 ## Récapitulatif rapide
 
 | Piège | Solution |
@@ -129,3 +168,6 @@ if (pret) { /* ... */ }   // ❌ peut s'exécuter après un réveil intempestif,
 | `.get()` appelé deux fois | Le stocker après le premier appel |
 | `std::async` sans politique explicite | `std::launch::async` |
 | `wait()` sans prédicat/boucle | `wait(verrou, predicat)` |
+| RAII supposé actif après un signal | Ne jamais compter sur un destructeur après un signal fatal |
+| `atomic` non lock-free dans un handler | Vérifier `is_lock_free()` ou utiliser `sig_atomic_t` |
+| Exception levée depuis un handler | Ne jamais lever depuis un handler de signal |
