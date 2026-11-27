@@ -45,6 +45,7 @@ X_train, X_test, y_train, y_test = train_test_split(
 
 ## Normalisation
 
+Pour le détail des deux formules (`(x−min)/(max−min)` vs `(x−μ)/σ`), pourquoi la standardisation reste moins sensible aux outliers, et pourquoi fit/transform doivent rester séparés — voir [[Probabilites 10 — Mise à l'échelle (min-max & standardisation)]].
 
 ```python
 from sklearn.preprocessing import StandardScaler, MinMaxScaler

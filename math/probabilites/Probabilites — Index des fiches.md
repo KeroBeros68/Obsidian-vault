@@ -19,6 +19,7 @@
 
 - [[Probabilites 08 — Tests d'hypothèse]]
 - [[Probabilites 09 — Chi² & intervalles de confiance]]
+- [[Probabilites 10 — Mise à l'échelle (min-max & standardisation)]]
 
 ### Référence
 
