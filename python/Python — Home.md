@@ -19,6 +19,7 @@
 
 ### Utilitaires
 
+- [[Environnements — Index des fiches]] ← Conda, Jupyter — gérer son espace de travail Python
 - [[tqdm — Index des fiches]]
 - [[AST Python — Index des fiches]]
 - [[fire — Index des fiches]]
@@ -36,7 +37,7 @@ Langage   : Bases → OOP → Générateurs → Typing → Décorateurs → asyn
 
 Données   : Bases → NumPy → Pandas → Matplotlib / Seaborn
 
-IA        : NumPy → Pandas → ML (scikit-learn)
+IA        : Environnements (Conda/Jupyter) → NumPy → Pandas → ML (scikit-learn, manquant)
 ```
 
 ## Prérequis & suite

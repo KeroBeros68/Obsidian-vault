@@ -4,12 +4,12 @@
 
 Modules absents référencés dans des fiches existantes ou représentant une continuation naturelle des parcours couverts. Classés par impact sur la navigation et la compréhension.
 
-**État du vault au 2026-09-26 :** 871 notes — Python (122 fiches), IA (139), DevOps (102), BDD (88), C++ (70), Algo (40), C (48), Math (16), Linux (5), Regex (3)
+**État du vault au 2026-12-01 :** 879 notes — Python (125 fiches), IA (139), DevOps (102), BDD (88), C++ (70), Algo (40), C (48), Math (16), Linux (5), Regex (3)
 
 > [!info] Mise à jour majeure
 > Le vault a beaucoup grossi depuis le dernier état des lieux (2026-07-02, 357 fiches) : domaine `cpp/` créé et achevé (70 fiches, 10 modules dont [[STL Conteneurs 08 — Combiner des hachages (hash_combine)]] ajoutée après coup), domaine `linux/` démarré, domaine `bdd/` créé de toutes pièces, `devops/` étendu (documentation, transfert-fichiers, serveurs web), `ia/` fortement enrichi (LiteLLM, Ollama, PydanticAI, Qdrant, MCP, DSPy, constrained decoding...). Ce fichier a été entièrement revérifié par scan des liens morts et des mentions `[[Manques]]` réelles plutôt que remis à jour à la main.
 >
-> **Depuis la dernière mise à jour (2026-09-24) :** nouveau module [[Sockets — Index des fiches]] dans `c/` (10 fiches — socket(), TCP/UDP, IPv6, select/poll/epoll, non bloquant) ; nouveau domaine `algo/bruit-procedural/` ([[Bruit Procédural 01 — Perlin Noise]]) ; ajout de [[STL Conteneurs 08 — Combiner des hachages (hash_combine)]]. Aucun nouveau lien mort introduit par ces ajouts (vérifié par re-scan).
+> **Depuis la dernière mise à jour (2026-09-24) :** nouveau module [[Sockets — Index des fiches]] dans `c/` (10 fiches — socket(), TCP/UDP, IPv6, select/poll/epoll, non bloquant) ; nouveau domaine `algo/bruit-procedural/` ([[Bruit Procédural 01 — Perlin Noise]]) ; ajout de [[STL Conteneurs 08 — Combiner des hachages (hash_combine)]] ; fiche [[Probabilites 10 — Mise à l'échelle (min-max & standardisation)]] ; fiche [[Concurrence C++ 07 — Signaux & std::signal]] ; nouveau module [[Environnements — Index des fiches]] dans `python/` (Conda, Jupyter — 3 fiches, point de départ du futur domaine `ml/`). Aucun nouveau lien mort introduit par ces ajouts (vérifié par re-scan).
 
 ---
 
@@ -109,6 +109,14 @@ Pas de lien mort littéral, mais mentionnées via `[[Manques]]` dans plusieurs f
 - **Contenu attendu :** TLS, rôles, moindre privilège, `mysqldump` avancé, `mysqlsh`, PITR via binlog — dimensionnement fin (buffer pool, connexions, slow query log) déjà partiellement couvert par MySQL 11
 - **Parcours :** MySQL 10-20 → **Sécurisation & Sauvegarde avancées**
 
+### Domaine `ml/` — fondamentaux & apprentissage supervisé
+- **Contexte :** source identifiée (`lien`, cours MLOps de stephane-robert.info) — 7 pages fetchées et résumées, 3 déjà couvertes par [[Environnements — Index des fiches]] (`python/environnements/` : Conda, Jupyter, premier notebook). Il reste 4 pages/fiches à transformer, formant un nouveau domaine `ml/`.
+- **Mentionné via `[[Manques]]` dans :** Environnements — Index des fiches ; Python — Home (parcours "IA")
+- **Contenu attendu :**
+  - `ml/fondamentaux/` : Qu'est-ce que le ML (définition, cycle en 4 étapes, cas d'usage) ; Data Science/ML/IA/Deep Learning (comparatif + disciplines/métiers/cycle CRISP-DM) ; Types d'apprentissage (supervisé/non supervisé/semi-supervisé/renforcement)
+  - `ml/supervise/` : Régression linéaire (moindres carrés, scikit-learn, R²/RMSE, simple vs multiple)
+- **Parcours :** [[Environnements — Index des fiches]] → **ml/fondamentaux** → **ml/supervise** → (non supervisé/k-means, deep learning/PyTorch — pages pas encore publiées par la source au 2026-10-17)
+
 ---
 
 ## Priorité 4 — Mentions ponctuelles
@@ -128,7 +136,6 @@ Guides annoncés par une source mais non couverts, cités dans une seule fiche �
 | **Programmation dynamique** | Home.md (parcours transversal, pas de lien mort actif) | Mémoïsation, bottom-up, sac à dos, LCS, edit distance |
 | **I/O fichiers en C (`FILE*`)** | Aucune mention active actuellement | `fopen`/`fclose`, `fread`/`fwrite`, `FILE*` vs `int fd` |
 | **Calcul différentiel** | Aucune mention active actuellement | Dérivées, gradient, jacobien — prérequis Deep Learning |
-| **ML / scikit-learn** | Aucune mention active actuellement (Pandas/Matplotlib ML antérieurs non re-vérifiés) | Pipeline ML, `sklearn.model_selection`/`metrics`, modèles classiques |
 | **Deep Learning / PyTorch** | Aucune mention active actuellement | Tenseurs, autograd, `nn.Module`, boucle d'entraînement |
 | **Simplex / Value / Worley noise** | Bruit Procédural — Index | Alternatives au bruit de Perlin, citées en aperçu dans [[Bruit Procédural 01 — Perlin Noise]] |
 
@@ -154,6 +161,7 @@ Guides annoncés par une source mais non couverts, cités dans une seule fiche �
 | Chainlit | 🟡 P3 | 1 mention |
 | Flux dans les réseaux | 🟡 P3 | 1 mention |
 | MySQL sécurisation & sauvegarde avancées | 🟡 P3 | 3 mentions (« guide Sécurisation ») |
+| Domaine `ml/` (fondamentaux & supervisé) | 🟡 P3 | 2 mentions, source identifiée (4 pages restantes) |
 | LlamaIndex | 🔵 P4 | Cité 15+ fois, jamais flaggé comme manque |
 | LiteLLM suite avancée | 🔵 P4 | 2 mentions |
 | Ollama intégration Python | 🔵 P4 | 2 mentions |
@@ -165,6 +173,5 @@ Guides annoncés par une source mais non couverts, cités dans une seule fiche �
 | Programmation dynamique | 🔵 P4 | Parcours Home.md uniquement |
 | I/O fichiers en C | 🔵 P4 | Aucune mention active |
 | Calcul différentiel | 🔵 P4 | Aucune mention active |
-| ML / scikit-learn | 🔵 P4 | Aucune mention active |
-| Deep Learning / PyTorch | 🔵 P4 | Aucune mention active |
+| Deep Learning / PyTorch | 🔵 P4 | Aucune mention active ; suite logique de `ml/supervise` |
 | Simplex / Value / Worley noise | 🔵 P4 | Cités en aperçu dans Bruit Procédural 01 |
