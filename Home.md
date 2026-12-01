@@ -21,6 +21,7 @@
 ## Intelligence Artificielle
 
 - [[IA — Home]]
+- [[ML — Home]] ← en construction — machine learning classique (distinct de l'IA générative/LLM ci-dessus)
 
 ## DevOps
 
@@ -41,7 +42,7 @@
 ```
 API Python   : Bases Python → OOP → Typing → Décorateurs → asyncio → Pydantic → FastAPI → SQLAlchemy
 
-Data / ML    : Bases Python → NumPy → Pandas → Algèbre linéaire → ML / scikit-learn
+Data / ML    : Bases Python → NumPy → Pandas → Algèbre linéaire → Environnements → ML Fondamentaux → Supervisé
 
 IA & Agents  : IA 01-03 → RAG → Agents → MCP → Fine-tuning
 
