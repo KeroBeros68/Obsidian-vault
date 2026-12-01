@@ -11,7 +11,7 @@
 
 ### Apprentissage supervisé
 
-- [[Supervisé — Index des fiches]] ← régression linéaire
+- [[Supervisé — Index des fiches]] ← ✅ démarré — régression linéaire
 
 ### À venir *(pages pas encore publiées par la source au 2026-10-17)*
 
