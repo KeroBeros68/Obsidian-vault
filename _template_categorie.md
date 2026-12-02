@@ -121,6 +121,12 @@ mauvais_usage();  // ❌ erreur ou UB
 
 > [!warning] Titre
 > Ce qui surprend ou ce qu'on oublie facilement.
+
+## Prérequis & suite
+
+- [[Module — Index des fiches]] ← retour à l'index du module
+- [[Module NN — Titre]] ← fiche précédente du module
+- [[Autre module — Titre ou Index]] ← prérequis ou suite logique réelle (pas de lien décoratif)
 ```
 
 **Identifiants de langage courants :**
@@ -159,6 +165,12 @@ entrée → [étape 1] → [étape 2] → sortie
 
 > [!tip] Titre
 > Intuition ou analogie utile.
+
+## Prérequis & suite
+
+- [[Module — Index des fiches]] ← retour à l'index du module
+- [[Module NN — Titre]] ← fiche précédente du module
+- [[Autre module — Titre ou Index]] ← prérequis ou suite logique réelle (pas de lien décoratif)
 ```
 
 ---
@@ -228,6 +240,13 @@ bonne_approche();     // ✅
 - **Tag 1** = domaine : `#python` `#cpp` `#rust` `#js` `#java` `#csharp` `#zig` `#math` `#algo` `#devops` `#ia`
 - **Tag 2** = module : `#numpy` `#stl` `#ownership` `#graphes` `#docker` `#transformers`
 - **Tags suivants** = sujet de la fiche : `#bases` `#avancé` `#référence` `#pièges` `#mémoire` `#async`
+
+### Prérequis & suite — aussi sur les fiches numérotées
+
+Depuis 2026-12, chaque fiche numérotée se termine par une section `## Prérequis & suite` (pas seulement les fichiers Index) : retour à l'index du module, fiche précédente/suivante, et dépendances conceptuelles réelles vers d'autres fiches/modules — jamais un lien décoratif.
+
+> [!info] Dette de migration en cours
+> Introduit après coup : une majorité des fiches pré-existantes (notamment `c/`, `python/bases`, etc.) n'ont pas encore cette section. Pas de rattrapage planifié dans l'immédiat — à combler fiche par fiche à l'occasion, pas en campagne dédiée.
 
 ### Callouts
 
