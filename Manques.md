@@ -10,6 +10,10 @@ Modules absents référencés dans des fiches existantes ou représentant une co
 > Le vault a beaucoup grossi depuis le dernier état des lieux (2026-07-02, 357 fiches) : domaine `cpp/` créé et achevé (70 fiches, 10 modules dont [[STL Conteneurs 08 — Combiner des hachages (hash_combine)]] ajoutée après coup), domaine `linux/` démarré, domaine `bdd/` créé de toutes pièces, `devops/` étendu (documentation, transfert-fichiers, serveurs web), `ia/` fortement enrichi (LiteLLM, Ollama, PydanticAI, Qdrant, MCP, DSPy, constrained decoding...). Ce fichier a été entièrement revérifié par scan des liens morts et des mentions `[[Manques]]` réelles plutôt que remis à jour à la main.
 >
 > **Depuis la dernière mise à jour (2026-09-24) :** nouveau module [[Sockets — Index des fiches]] dans `c/` (10 fiches — socket(), TCP/UDP, IPv6, select/poll/epoll, non bloquant) ; nouveau domaine `algo/bruit-procedural/` ([[Bruit Procédural 01 — Perlin Noise]]) ; ajout de [[STL Conteneurs 08 — Combiner des hachages (hash_combine)]] ; fiche [[Probabilites 10 — Mise à l'échelle (min-max & standardisation)]] ; fiche [[Concurrence C++ 07 — Signaux & std::signal]] ; nouveau module [[Environnements — Index des fiches]] dans `python/` (Conda, Jupyter — 3 fiches, point de départ du futur domaine `ml/`). Aucun nouveau lien mort introduit par ces ajouts (vérifié par re-scan).
+>
+> **2026-12-16 (suite à l'audit des repos publics GitHub de l'utilisateur) :** nouveau module [[Équations polynomiales — Index des fiches]] dans `math/` (2 fiches — forme réduite/degré, discriminant & racines, motivé par `42-ComputorV1`) ; nouveau module [[Réseau C++ — Index des fiches]] dans `cpp/` (2 fiches — RAII appliqué aux sockets, exceptions vs codes d'erreur, motivé par `42-TAP`) ; fiche [[Supervisé 02 — Régression logistique]] dans `ml/supervise/` (motivée par `42-DSLR`).
+>
+> **2026-12-22/23 :** nouveau domaine `blockchain/` créé et achevé (motivé par `42-Tokenizer` — token ERC-20 + multisig sur Ethereum Sepolia) — 5 modules, 24 fiches : [[Blockchain Fondamentaux — Index des fiches]], [[Solidity — Index des fiches]], [[ERC-20 & OpenZeppelin — Index des fiches]], [[Multisig & Sécurité — Index des fiches]], [[Hardhat — Index des fiches]]. Le pattern proxy/upgradeable reste volontairement hors périmètre (voir P4).
 
 ---
 
@@ -109,14 +113,15 @@ Pas de lien mort littéral, mais mentionnées via `[[Manques]]` dans plusieurs f
 - **Contenu attendu :** TLS, rôles, moindre privilège, `mysqldump` avancé, `mysqlsh`, PITR via binlog — dimensionnement fin (buffer pool, connexions, slow query log) déjà partiellement couvert par MySQL 11
 - **Parcours :** MySQL 10-20 → **Sécurisation & Sauvegarde avancées**
 
-### Domaine `ml/` — suite (non supervisé, classification, deep learning)
-- **Contexte :** les 7 pages identifiées dans `lien` (cours MLOps de stephane-robert.info) sont désormais toutes traitées — [[Environnements — Index des fiches]] (`python/`), [[ML Fondamentaux — Index des fiches]] et [[Supervisé — Index des fiches]] (`ml/`). Les suites ci-dessous sont les continuations naturelles, pas encore sourcées.
+### Domaine `ml/` — suite (non supervisé, deep learning, classification avancée)
+- **Contexte :** les 7 pages identifiées dans `lien` (cours MLOps de stephane-robert.info) sont désormais toutes traitées — [[Environnements — Index des fiches]] (`python/`), [[ML Fondamentaux — Index des fiches]] et [[Supervisé — Index des fiches]] (`ml/`). [[Supervisé 02 — Régression logistique]] ajoutée après coup (2026-12), motivée par le repo `42-DSLR` de l'utilisateur. Les suites ci-dessous sont les continuations naturelles, pas encore sourcées.
 - **Mentionné via `[[Manques]]` dans :** Supervisé — Index des fiches ; ML — Home
 - **Contenu attendu :**
-  - `ml/supervise/` : classification (régression logistique, k-NN, arbres/forêts aléatoires) — mentionnée dans [[ML Fondamentaux 03 — Types d'apprentissage]] mais jamais détaillée
+  - `ml/supervise/` : k-NN, arbres/forêts aléatoires, métriques précision/rappel/F1 détaillées — la régression logistique (classification binaire de base) est désormais couverte
   - `ml/non-supervise/` : clustering (k-means, méthode du coude, coefficient de silhouette) — pages de la source pas encore publiées au 2026-10-17
   - `ml/deep-learning/` : réseaux de neurones, PyTorch — idem, modules optionnels pas encore publiés
-- **Parcours :** [[Supervisé — Index des fiches]] → **classification** → **ml/non-supervise** → **ml/deep-learning**
+- **Parcours :** [[Supervisé — Index des fiches]] → **k-NN / arbres** → **ml/non-supervise** → **ml/deep-learning**
+- **Note :** `ml/supervise/` n'a toujours pas de `Pièges classiques` — dette de migration connue, pas de rattrapage planifié (voir `_template_categorie.md`).
 
 ---
 
@@ -138,6 +143,9 @@ Guides annoncés par une source mais non couverts, cités dans une seule fiche �
 | **I/O fichiers en C (`FILE*`)** | Aucune mention active actuellement | `fopen`/`fclose`, `fread`/`fwrite`, `FILE*` vs `int fd` |
 | **Calcul différentiel** | Aucune mention active actuellement | Dérivées, gradient, jacobien — prérequis `ml/deep-learning` |
 | **Simplex / Value / Worley noise** | Bruit Procédural — Index | Alternatives au bruit de Perlin, citées en aperçu dans [[Bruit Procédural 01 — Perlin Noise]] |
+| **Équations polynomiales — degré ≥ 3** | Équations polynomiales — Index ; Équations polynomiales 02 | Résolution par factorisation (racine évidente, division polynomiale), motivée par le bonus du repo `42-ComputorV1` |
+| **Nombres complexes — arithmétique générale** | Équations polynomiales — Index ; Équations polynomiales 02 | Forme algébrique/trigonométrique, module/argument, opérations — ici seule la racine carrée d'un négatif est introduite, pas l'arithmétique complexe complète |
+| **Pattern proxy / contrat upgradeable** | Multisig & Sécurité — Index ; Multisig & Sécurité 04 | Proxies UUPS/Transparent, séparation adresse publique/implémentation, pièges de collision de slots de storage — volontairement hors périmètre du module `blockchain/multisig-securite` |
 
 ---
 
@@ -161,7 +169,7 @@ Guides annoncés par une source mais non couverts, cités dans une seule fiche �
 | Chainlit | 🟡 P3 | 1 mention |
 | Flux dans les réseaux | 🟡 P3 | 1 mention |
 | MySQL sécurisation & sauvegarde avancées | 🟡 P3 | 3 mentions (« guide Sécurisation ») |
-| Domaine `ml/` — classification, non supervisé, deep learning | 🟡 P3 | 2 mentions (Supervisé — Index, ML — Home) |
+| Domaine `ml/` — non supervisé, deep learning, classification avancée | 🟡 P3 | 2 mentions (Supervisé — Index, ML — Home) |
 | LlamaIndex | 🔵 P4 | Cité 15+ fois, jamais flaggé comme manque |
 | LiteLLM suite avancée | 🔵 P4 | 2 mentions |
 | Ollama intégration Python | 🔵 P4 | 2 mentions |
@@ -174,3 +182,6 @@ Guides annoncés par une source mais non couverts, cités dans une seule fiche �
 | I/O fichiers en C | 🔵 P4 | Aucune mention active |
 | Calcul différentiel | 🔵 P4 | Aucune mention active |
 | Simplex / Value / Worley noise | 🔵 P4 | Cités en aperçu dans Bruit Procédural 01 |
+| Équations polynomiales — degré ≥ 3 | 🔵 P4 | 2 mentions (Équations polynomiales — Index, fiche 02) |
+| Nombres complexes — arithmétique générale | 🔵 P4 | 2 mentions (Équations polynomiales — Index, fiche 02) |
+| Pattern proxy / contrat upgradeable | 🔵 P4 | 2 mentions (Multisig & Sécurité — Index, fiche 04) |
