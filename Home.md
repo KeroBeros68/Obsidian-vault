@@ -23,6 +23,10 @@
 - [[IA — Home]]
 - [[ML — Home]] ← en construction — machine learning classique (distinct de l'IA générative/LLM ci-dessus)
 
+## Blockchain
+
+- [[Blockchain — Home]] ← 5 modules, 24 fiches
+
 ## DevOps
 
 - [[DevOps — Home]]
@@ -49,4 +53,6 @@ IA & Agents  : IA 01-03 → RAG → Agents → MCP → Fine-tuning
 Algo         : Structures de données → Tri → Graphes → Programmation dynamique
 
 Systèmes C   : Bases C → Pointeurs → Mémoire → Posix → Pthread → stdatomic
+
+Blockchain   : Fondamentaux → Solidity → ERC-20/OpenZeppelin → Multisig & Sécurité → Hardhat
 ```
