@@ -5,6 +5,7 @@
 ### Algèbre
 
 - [[Algèbre linéaire — Index des fiches]]
+- [[Équations polynomiales — Index des fiches]]
 
 ### Probabilités & Statistiques
 
