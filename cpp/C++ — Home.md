@@ -29,11 +29,12 @@
 ### Système
 
 - [[Concurrence C++ — Index des fiches]] ← (7 fiches) — std::thread, mutex, future/promise, signaux — à mettre en regard de [[Pthread — Index des fiches]] et [[Posix — Index des fiches]] (C)
+- [[Réseau C++ — Index des fiches]] ← (2 fiches) — RAII appliqué aux sockets, exceptions vs codes d'erreur — à mettre en regard de [[Sockets — Index des fiches]] (C)
 
 ## Parcours recommandé
 
 ```
-Bases → POO → Héritage & Polymorphisme → Mémoire moderne → Templates → STL Conteneurs → STL Algorithmes → Exceptions → C++ Moderne → Concurrence
+Bases → POO → Héritage & Polymorphisme → Mémoire moderne → Templates → STL Conteneurs → STL Algorithmes → Exceptions → C++ Moderne → Concurrence → Réseau
 ```
 
 ## Prérequis & suite
