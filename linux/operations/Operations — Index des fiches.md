@@ -13,6 +13,7 @@
 ### Référence
 
 - [[Operations — Glossaire]]
+- [[Operations — Pièges classiques]]
 
 ## Prérequis & suite
 
