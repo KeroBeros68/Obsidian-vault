@@ -98,8 +98,11 @@ except Exception:
 
 `logger.exception` ne s'utilise que dans un bloc `except` — il capture automatiquement la trace de l'exception en cours, sans avoir à la formater soi-même (voir [[Bases Python 07 — Gestion d'erreurs]] pour le rappel du bloc `try`/`except` sous-jacent).
 
-## Pour aller plus loin
+## Prérequis & suite
 
-Voir [[Bases Python 07 — Gestion d'erreurs]] pour le `try`/`except` sous-jacent à `logger.exception`, et [[Stdlib Pratique — Index des fiches]] pour les autres outils pratiques de ce module.
+- [[Stdlib Pratique — Index des fiches]] ← retour à l'index du module
+- [[Stdlib Pratique 04 — YAML, PyYAML]] ← fiche précédente du module
+- [[Bases Python 07 — Gestion d'erreurs]] ← prérequis : le `try`/`except` sous-jacent à `logger.exception`
+- [[Stdlib Pratique 06 — datetime, création, arithmétique & fuseaux horaires]] ← suite
 
 Sources : [Le module logging en Python — Stéphane Robert](https://www.stephane-robert.info/docs/developper/programmation/python/logging/)

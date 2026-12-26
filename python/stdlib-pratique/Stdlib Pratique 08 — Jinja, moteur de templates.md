@@ -96,8 +96,11 @@ env = Environment(loader=FileSystemLoader("templates/"), autoescape=True)
 > ```
 > Pour tout gabarit dont la sortie finale est du HTML réellement servi à un navigateur, `autoescape=True` doit être activé — c'est la configuration par défaut quand Jinja est utilisé via Flask ou FastAPI, mais pas quand `Template`/`Environment` sont instanciés directement à la main, comme dans les exemples ci-dessus.
 
-## Pour aller plus loin
+## Prérequis & suite
 
-Voir [[Stdlib Pratique 03 — JSON, sérialisation & désérialisation]] et [[Stdlib Pratique 04 — YAML, PyYAML]] pour les deux autres formats de données couramment combinés à Jinja (un gabarit généré à partir de données chargées depuis l'un ou l'autre).
+- [[Stdlib Pratique — Index des fiches]] ← retour à l'index du module
+- [[Stdlib Pratique 07 — requests, HTTP client]] ← fiche précédente du module
+- [[Stdlib Pratique 03 — JSON, sérialisation & désérialisation]] ← lien : un gabarit généré à partir de données chargées en JSON
+- [[Stdlib Pratique 04 — YAML, PyYAML]] ← lien : idem depuis un fichier YAML
 
 Sources : [Jinja, le moteur de templates Python — Stéphane Robert](https://www.stephane-robert.info/docs/developper/programmation/python/jinja/)

@@ -79,8 +79,10 @@ description_repliee: >
 
 `|` conserve les sauts de ligne tels quels ; `>` les remplace par des espaces (texte "replié" sur une seule ligne logique) — utile pour un paragraphe de description écrit sur plusieurs lignes dans le fichier sans vouloir ces sauts dans la valeur finale.
 
-## Pour aller plus loin
+## Prérequis & suite
 
-Voir [[Stdlib Pratique 03 — JSON, sérialisation & désérialisation]] pour le format natif de la bibliothèque standard, plus strict mais sans dépendance externe ni piège de typage implicite.
+- [[Stdlib Pratique — Index des fiches]] ← retour à l'index du module
+- [[Stdlib Pratique 03 — JSON, sérialisation & désérialisation]] ← fiche précédente du module : le format natif de la bibliothèque standard, plus strict mais sans dépendance externe ni piège de typage implicite
+- [[Stdlib Pratique 05 — Logging, niveaux, handlers & getLogger]] ← suite
 
 Sources : [Manipuler du YAML en Python — Stéphane Robert](https://www.stephane-robert.info/docs/developper/programmation/python/yaml/)

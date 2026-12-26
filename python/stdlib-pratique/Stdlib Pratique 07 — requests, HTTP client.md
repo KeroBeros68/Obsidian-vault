@@ -91,8 +91,12 @@ with requests.Session() as session:
 
 Une `Session` évite de répéter les en-têtes, cookies ou l'authentification à chaque appel, et réutilise la connexion TCP sous-jacente entre plusieurs requêtes vers le même hôte — un vrai gain de performance dès que plusieurs appels successifs visent la même API, pas seulement une commodité d'écriture.
 
-## Pour aller plus loin
+## Prérequis & suite
 
-Voir [[Stdlib Pratique 03 — JSON, sérialisation & désérialisation]] pour le format d'échange le plus courant avec une API HTTP, et [[Bases Python 07 — Gestion d'erreurs]] pour le rappel du `try`/`except` sous-jacent à la gestion des exceptions réseau.
+- [[Stdlib Pratique — Index des fiches]] ← retour à l'index du module
+- [[Stdlib Pratique 06 — datetime, création, arithmétique & fuseaux horaires]] ← fiche précédente du module
+- [[Stdlib Pratique 03 — JSON, sérialisation & désérialisation]] ← prérequis : le format d'échange le plus courant avec une API HTTP
+- [[Bases Python 07 — Gestion d'erreurs]] ← prérequis : le `try`/`except` sous-jacent à la gestion des exceptions réseau
+- [[Stdlib Pratique 08 — Jinja, moteur de templates]] ← suite
 
 Sources : [requests, le client HTTP de référence — Stéphane Robert](https://www.stephane-robert.info/docs/developper/programmation/python/requests/)

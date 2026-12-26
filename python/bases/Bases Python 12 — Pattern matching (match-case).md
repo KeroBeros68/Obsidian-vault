@@ -117,8 +117,11 @@ Le `if` après un motif n'est évalué que si le motif lui-même a déjà match�
 > [!tip] Quand préférer `match` à `if`/`elif`
 > `match` apporte un vrai gain quand la logique porte sur la *structure* d'une valeur (type, forme d'un tuple/dict, champs d'une classe) — pas pour une simple suite de comparaisons d'égalité, où `if`/`elif` ou un dictionnaire de dispatch restent plus directs.
 
-## Pour aller plus loin
+## Prérequis & suite
 
-Voir [[OOP Python 09 — Dataclasses en détail]] pour `__match_args__` et la capture par classe, et [[Bases Python 03 — Dictionnaires & ensembles]] pour les structures de données couramment déstructurées par un motif.
+- [[Bases Python — Index des fiches]] ← retour à l'index du module
+- [[Bases Python 11 — Gestionnaires de contexte (context managers)]] ← fiche précédente du module
+- [[OOP Python 09 — Dataclasses en détail]] ← lien : `__match_args__` et la capture par classe
+- [[Bases Python 03 — Dictionnaires & ensembles]] ← lien : structures de données couramment déstructurées par un motif
 
 Sources : [Le pattern matching avec match-case — Stéphane Robert](https://www.stephane-robert.info/docs/developper/programmation/python/match-case/)

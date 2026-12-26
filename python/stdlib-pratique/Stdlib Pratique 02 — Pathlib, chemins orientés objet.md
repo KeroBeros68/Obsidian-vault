@@ -86,8 +86,11 @@ Path.cwd()                    # répertoire de travail courant
 Path.home()                   # dossier personnel de l'utilisateur
 ```
 
-## Pour aller plus loin
+## Prérequis & suite
 
-Voir [[Stdlib Pratique 01 — Fichiers, lecture & écriture]] pour `open()` et le traitement ligne par ligne, et [[Bases Python 06 — Modules & imports]] pour le premier aperçu de `pathlib` au sein des modules standard courants.
+- [[Stdlib Pratique — Index des fiches]] ← retour à l'index du module
+- [[Stdlib Pratique 01 — Fichiers, lecture & écriture]] ← fiche précédente du module : `open()` et le traitement ligne par ligne
+- [[Bases Python 06 — Modules & imports]] ← prérequis : premier aperçu de `pathlib` au sein des modules standard courants
+- [[Stdlib Pratique 03 — JSON, sérialisation & désérialisation]] ← suite
 
 Sources : [Manipuler des chemins avec pathlib — Stéphane Robert](https://www.stephane-robert.info/docs/developper/programmation/python/pathlib/)

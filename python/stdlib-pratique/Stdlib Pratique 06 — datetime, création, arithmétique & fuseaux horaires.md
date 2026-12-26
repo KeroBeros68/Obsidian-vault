@@ -82,8 +82,12 @@ tokyo = paris.astimezone(ZoneInfo("Asia/Tokyo"))   # même instant, fuseau diff�
 > [!warning] Mélanger naïf et aware casse silencieusement, jusqu'à l'exception
 > Deux `datetime` naïfs se comparent sans erreur mais en supposant implicitement le même fuseau — correct tant que tout le code tourne dans un seul fuseau, faux dès qu'une donnée vient d'ailleurs (un serveur en UTC, un utilisateur dans un autre pays). Stocker et manipuler en UTC (`datetime.now(timezone.utc)`), convertir vers un fuseau local seulement à l'affichage final, évite la classe entière de bugs liés aux fuseaux horaires.
 
-## Pour aller plus loin
+## Prérequis & suite
 
-Voir [[Stdlib Pratique 03 — JSON, sérialisation & désérialisation]] pour sérialiser une date (`isoformat()` + `default=`), et [[Bases Python 10 — Formatage des chaînes (f-strings, format specs, t-strings)]] pour insérer un `strftime` directement dans une f-string.
+- [[Stdlib Pratique — Index des fiches]] ← retour à l'index du module
+- [[Stdlib Pratique 05 — Logging, niveaux, handlers & getLogger]] ← fiche précédente du module
+- [[Stdlib Pratique 03 — JSON, sérialisation & désérialisation]] ← lien : sérialiser une date (`isoformat()` + `default=`)
+- [[Bases Python 10 — Formatage des chaînes (f-strings, format specs, t-strings)]] ← lien : insérer un `strftime` directement dans une f-string
+- [[Stdlib Pratique 07 — requests, HTTP client]] ← suite
 
 Sources : [Manipuler les dates et heures en Python — Stéphane Robert](https://www.stephane-robert.info/docs/developper/programmation/python/datetime/)

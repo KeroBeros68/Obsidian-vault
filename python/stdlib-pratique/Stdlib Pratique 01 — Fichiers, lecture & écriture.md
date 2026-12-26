@@ -80,8 +80,10 @@ with open("image.png", mode="rb") as f:
 
 Le mode binaire (`"rb"`/`"wb"`) ne passe jamais par un décodage de texte — nécessaire pour tout fichier qui n'est pas du texte (images, archives, exécutables) ou quand les octets exacts doivent être préservés sans interprétation.
 
-## Pour aller plus loin
+## Prérequis & suite
 
-Voir [[Bases Python 11 — Gestionnaires de contexte (context managers)]] pour le protocole `with` sous-jacent, et [[Stdlib Pratique 02 — Pathlib, chemins orientés objet]] pour manipuler les chemins avant d'ouvrir un fichier.
+- [[Stdlib Pratique — Index des fiches]] ← retour à l'index du module
+- [[Bases Python 11 — Gestionnaires de contexte (context managers)]] ← prérequis : le protocole `with` sous-jacent
+- [[Stdlib Pratique 02 — Pathlib, chemins orientés objet]] ← suite : manipuler les chemins avant d'ouvrir un fichier
 
 Sources : [Manipuler des fichiers en Python — Stéphane Robert](https://www.stephane-robert.info/docs/developper/programmation/python/fichiers/)

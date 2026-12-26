@@ -101,8 +101,10 @@ except json.JSONDecodeError as e:
 
 `JSONDecodeError` hérite de `ValueError` — un `except ValueError` la capture aussi, mais capturer le type précis donne accès à `e.pos` (position du caractère fautif) et `e.lineno`/`e.colno`, utiles pour localiser l'erreur dans un fichier source.
 
-## Pour aller plus loin
+## Prérequis & suite
 
-Voir [[Stdlib Pratique 04 — YAML, PyYAML]] pour un format de sérialisation alternatif, plus lisible pour des fichiers de configuration mais sans équivalent natif en Python.
+- [[Stdlib Pratique — Index des fiches]] ← retour à l'index du module
+- [[Stdlib Pratique 02 — Pathlib, chemins orientés objet]] ← fiche précédente du module
+- [[Stdlib Pratique 04 — YAML, PyYAML]] ← suite : un format de sérialisation alternatif, plus lisible pour des fichiers de configuration mais sans équivalent natif en Python
 
 Sources : [Manipuler du JSON en Python — Stéphane Robert](https://www.stephane-robert.info/docs/developper/programmation/python/json/)

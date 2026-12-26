@@ -107,8 +107,11 @@ with suppress(FileNotFoundError):
 
 Équivalent concis à un `try`/`except FileNotFoundError: pass` — voir [[Bases Python 07 — Gestion d'erreurs]] pour le rappel de ce pattern dans le contexte plus large de la gestion d'erreurs.
 
-## Pour aller plus loin
+## Prérequis & suite
 
-Voir [[Bases Python 07 — Gestion d'erreurs]] pour `try`/`finally` et `contextlib.suppress`, [[OOP Python 04 — Méthodes spéciales (dunder)]] pour `__enter__`/`__exit__` dans le contexte plus large des méthodes spéciales, et [[Déco 10 — Décorateurs de la librairie standard]] pour `@contextmanager` aux côtés des autres décorateurs de la librairie standard.
+- [[Bases Python — Index des fiches]] ← retour à l'index du module
+- [[Bases Python 07 — Gestion d'erreurs]] ← prérequis : `try`/`finally` et `contextlib.suppress`
+- [[OOP Python 04 — Méthodes spéciales (dunder)]] ← lien : `__enter__`/`__exit__` dans le contexte plus large des méthodes spéciales
+- [[Déco 10 — Décorateurs de la librairie standard]] ← lien : `@contextmanager` aux côtés des autres décorateurs de la librairie standard
 
 Sources : [Les gestionnaires de contexte en Python — Stéphane Robert](https://www.stephane-robert.info/docs/developper/programmation/python/context-managers/)
