@@ -241,6 +241,9 @@ bonne_approche();     // ✅
 - **Tag 2** = module : `#numpy` `#stl` `#ownership` `#graphes` `#docker` `#transformers`
 - **Tags suivants** = sujet de la fiche : `#bases` `#avancé` `#référence` `#pièges` `#mémoire` `#async`
 
+> [!info] Exception tolérée : tag 1 ≠ domaine
+> Quelques modules utilisent en tag 1 le nom du langage/outil plutôt que celui du domaine qui l'héberge, quand ce nom est lui-même la façon la plus naturelle de retrouver la fiche : `bdd/relationnelles/sql` (`#sql`), `algo/structures-de-donnees` (`#algorithmique`), `devops/bash` (`#shell`), `python/matplotlib-seaborn` (`#matplotlib`/`#seaborn`). Décision assumée plutôt que renommage — ne pas corriger ces tags, ne pas reproduire ce schéma hors de ces cas précis sans y réfléchir à nouveau.
+
 ### Prérequis & suite — aussi sur les fiches numérotées
 
 Depuis 2026-12, chaque fiche numérotée se termine par une section `## Prérequis & suite` (pas seulement les fichiers Index) : retour à l'index du module, fiche précédente/suivante, et dépendances conceptuelles réelles vers d'autres fiches/modules — jamais un lien décoratif.
