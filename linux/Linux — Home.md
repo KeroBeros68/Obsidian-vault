@@ -1,7 +1,7 @@
 #linux #home #index
 
-> [!info] Domaine en construction
-> Squelette préparé le 2026-07-07 à partir de la table des matières de [Admin-Serveurs — blog.stephane-robert.info](https://blog.stephane-robert.info/docs/admin-serveurs/). D'autres sources viendront enrichir ou réviser ce plan. Aucune fiche n'est encore rédigée — les liens ci-dessous sont volontairement des liens morts qui seront comblés module par module.
+> [!info] Domaine en construction — statut au 2026-12-26
+> Squelette préparé le 2026-07-07 à partir de la table des matières de [Admin-Serveurs — blog.stephane-robert.info](https://blog.stephane-robert.info/docs/admin-serveurs/). D'autres sources viendront enrichir ou réviser ce plan. Depuis : un seul module livré ([[Operations — Index des fiches|Opérations & SRE]], complet) — cadence volontairement lente, ce domaine n'est pas la priorité actuelle du vault. Les liens ci-dessous restent des liens morts assumés, comblés module par module sans calendrier fixé.
 
 ## Sous-catégories prévues
 
