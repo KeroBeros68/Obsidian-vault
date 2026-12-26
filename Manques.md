@@ -15,7 +15,7 @@ Modules absents référencés dans des fiches existantes ou représentant une co
 >
 > **2026-12-22/23 :** nouveau domaine `blockchain/` créé et achevé (motivé par `42-Tokenizer` — token ERC-20 + multisig sur Ethereum Sepolia) — 5 modules, 24 fiches : [[Blockchain Fondamentaux — Index des fiches]], [[Solidity — Index des fiches]], [[ERC-20 & OpenZeppelin — Index des fiches]], [[Multisig & Sécurité — Index des fiches]], [[Hardhat — Index des fiches]]. Le pattern proxy/upgradeable reste volontairement hors périmètre (voir P4).
 >
-> **2026-12-26 (suite au traitement du fichier `lien`) :** fiche [[Bases Python 11 — Gestionnaires de contexte (context managers)]] ajoutée dans `python/bases` (seul manque réel sur 19 liens vérifiés) ; nouveau module [[Stdlib Pratique — Index des fiches]] dans `python/` (5 fiches — fichiers, pathlib, JSON, YAML, logging) ; fiche [[Bases Python 12 — Pattern matching (match-case)]] ajoutée dans `python/bases`. `requests` et `jinja` (bibliothèques tierces) volontairement laissés de côté, voir P4.
+> **2026-12-26 (suite au traitement du fichier `lien`) :** fiche [[Bases Python 11 — Gestionnaires de contexte (context managers)]] ajoutée dans `python/bases` (seul manque réel sur 19 liens vérifiés) ; fiche [[Bases Python 12 — Pattern matching (match-case)]] ajoutée dans `python/bases` ; nouveau module [[Stdlib Pratique — Index des fiches]] dans `python/` créé puis complété en une seule session (8 fiches — fichiers, pathlib, JSON, YAML, logging, datetime, requests, Jinja). Les trois derniers manques identifiés (`datetime`, `requests`, `jinja`) ont été traités juste après leur ajout en P4.
 
 ---
 
@@ -139,7 +139,6 @@ Guides annoncés par une source mais non couverts, cités dans une seule fiche �
 | **RAG — Trafilatura & nettoyage texte** | RAG — Index | Extraction de contenu web en amont de l'indexation |
 | **Podman & containerd** | Conteneurs — Moteurs | Moteurs alternatifs à Docker, comparés mais non détaillés |
 | **Supply chain sécurité images Docker** | Conteneurs — OCI | Scan de vulnérabilités, SBOM, signatures d'images |
-| **`datetime` en Python** | Bases Python 10 | Création, arithmétique, fuseaux horaires |
 | **Makefile & build C** | Bash — Index (devops) | Règles, variables (`CC`/`CFLAGS`), phony targets, `.a`/`.so` |
 | **Programmation dynamique** | Home.md (parcours transversal, pas de lien mort actif) | Mémoïsation, bottom-up, sac à dos, LCS, edit distance |
 | **I/O fichiers en C (`FILE*`)** | Aucune mention active actuellement | `fopen`/`fclose`, `fread`/`fwrite`, `FILE*` vs `int fd` |
@@ -148,8 +147,6 @@ Guides annoncés par une source mais non couverts, cités dans une seule fiche �
 | **Équations polynomiales — degré ≥ 3** | Équations polynomiales — Index ; Équations polynomiales 02 | Résolution par factorisation (racine évidente, division polynomiale), motivée par le bonus du repo `42-ComputorV1` |
 | **Nombres complexes — arithmétique générale** | Équations polynomiales — Index ; Équations polynomiales 02 | Forme algébrique/trigonométrique, module/argument, opérations — ici seule la racine carrée d'un négatif est introduite, pas l'arithmétique complexe complète |
 | **Pattern proxy / contrat upgradeable** | Multisig & Sécurité — Index ; Multisig & Sécurité 04 | Proxies UUPS/Transparent, séparation adresse publique/implémentation, pièges de collision de slots de storage — volontairement hors périmètre du module `blockchain/multisig-securite` |
-| **`requests` (bibliothèque Python)** | Stdlib Pratique — Index | `get`/`post`, `Response`, sessions, exceptions — tierce partie, volontairement hors périmètre de `python/stdlib-pratique` |
-| **Jinja (templating)** | Stdlib Pratique — Index | Syntaxe `{{ }}`/`{% %}`, héritage de templates, filtres — tierce partie, aucune mention ailleurs dans le vault |
 
 ---
 
@@ -180,7 +177,6 @@ Guides annoncés par une source mais non couverts, cités dans une seule fiche �
 | RAG — Trafilatura | 🔵 P4 | 1 mention |
 | Podman & containerd | 🔵 P4 | 1 mention |
 | Supply chain sécurité Docker | 🔵 P4 | 1 mention |
-| `datetime` Python | 🔵 P4 | 1 mention |
 | Makefile & build C | 🔵 P4 | 1 mention |
 | Programmation dynamique | 🔵 P4 | Parcours Home.md uniquement |
 | I/O fichiers en C | 🔵 P4 | Aucune mention active |
@@ -189,5 +185,3 @@ Guides annoncés par une source mais non couverts, cités dans une seule fiche �
 | Équations polynomiales — degré ≥ 3 | 🔵 P4 | 2 mentions (Équations polynomiales — Index, fiche 02) |
 | Nombres complexes — arithmétique générale | 🔵 P4 | 2 mentions (Équations polynomiales — Index, fiche 02) |
 | Pattern proxy / contrat upgradeable | 🔵 P4 | 2 mentions (Multisig & Sécurité — Index, fiche 04) |
-| `requests` (bibliothèque Python) | 🔵 P4 | 1 mention (Stdlib Pratique — Index) |
-| Jinja (templating) | 🔵 P4 | 1 mention (Stdlib Pratique — Index) |
