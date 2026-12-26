@@ -159,6 +159,40 @@ list(range(1, 6))   # [1, 2, 3, 4, 5]
 
 ---
 
+## 🪤 Piège 12 — Oublier que `__exit__` décide de propager ou non l'exception
+
+```python
+class Connexion:
+    def __enter__(self):
+        return self
+
+    def __exit__(self, exc_type, exc_val, exc_tb):
+        self.fermer()
+        return True   # ❌ supprime SILENCIEUSEMENT toute exception, voulu ou non
+
+with Connexion() as c:
+    1 / 0   # ZeroDivisionError levée... puis avalée sans message par __exit__
+```
+
+> [!warning] `return True` dans `__exit__` n'est pas un simple nettoyage
+> Contrairement à `finally`, qui laisse toujours l'exception se propager après le nettoyage, `__exit__` peut explicitement l'arrêter en retournant une valeur vraie. Ne retourner `True` que lorsque supprimer l'exception est le comportement réellement voulu (par exemple dans un context manager dédié à ignorer certaines erreurs, comme `contextlib.suppress`) — sinon, retourner `False` ou ne rien retourner. Voir [[Bases Python 11 — Gestionnaires de contexte (context managers)]].
+
+---
+
+## 🪤 Piège 13 — `case` général placé avant un `case` plus précis
+
+```python
+match valeur:
+    case int():          # ❌ capture TOUS les int, y compris 0
+        return "entier"
+    case 0:              # inatteignable — jamais testé
+        return "zéro"
+```
+
+Le premier `case` qui matche l'emporte, exactement comme un `elif` — un motif large placé trop tôt rend silencieusement inatteignable tout motif plus précis placé après lui, sans erreur ni avertissement à l'exécution. Voir [[Bases Python 12 — Pattern matching (match-case)]].
+
+---
+
 ## Récapitulatif rapide
 
 | Piège | Solution |
@@ -174,3 +208,5 @@ list(range(1, 6))   # [1, 2, 3, 4, 5]
 | Concaténation de chaînes | `"".join(liste)` |
 | `range` exclusif | `range(1, n+1)` pour inclure `n` |
 | `strip("mot")` sur une sous-chaîne | `removeprefix`/`removesuffix` pour un texte exact |
+| `__exit__` qui retourne `True` sans le vouloir | Ne retourner une valeur vraie que pour supprimer délibérément une exception |
+| `case` général placé avant un `case` précis | Ordonner du plus spécifique au plus général, comme pour `if`/`elif` |

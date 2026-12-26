@@ -17,6 +17,8 @@
 - [[Bases Python 06 — Modules & imports]]
 - [[Bases Python 07 — Gestion d'erreurs]]
 - [[Bases Python 08 — Compréhensions]]
+- [[Bases Python 11 — Gestionnaires de contexte (context managers)]]
+- [[Bases Python 12 — Pattern matching (match-case)]]
 
 ### Référence
 
