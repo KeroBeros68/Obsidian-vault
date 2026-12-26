@@ -27,7 +27,7 @@
 
 ## Prérequis & suite
 
-- [[Typing — Annotations de type — Index des fiches]] ← suite : typage statique
+- [[Typing — Index des fiches]] ← suite : typage statique
 - [[NumPy — Index des fiches]] ← suite : calcul numérique
 - [[Pandas — Index des fiches]] ← suite : manipulation de données
 - [[Pydantic — Index des fiches]] ← suite : validation de données

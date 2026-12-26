@@ -178,10 +178,10 @@ ps.z = 3.0   # AttributeError: 'PointSlots' object has no attribute 'z'
 | Pydantic | Données externes à valider (API, config, formulaire) | Dépendance tierce à installer — voir [[Pydantic — Index des fiches]] |
 
 > [!warning] Une dataclass ne valide rien à l'exécution
-> `Article(reference=42, prix="cher")` fonctionne sans broncher : les annotations de type d'une dataclass ne sont, comme pour toute fonction Python, jamais vérifiées à l'exécution (voir [[Typing — Annotations de type — Index des fiches]]). Pour des données externes non fiables — corps de requête API, fichier de configuration, saisie utilisateur — il faut une validation réelle : c'est le rôle de [[Pydantic — Index des fiches]], qui vérifie et convertit les types automatiquement. La dataclass sert aux données que le code produit et maîtrise déjà.
+> `Article(reference=42, prix="cher")` fonctionne sans broncher : les annotations de type d'une dataclass ne sont, comme pour toute fonction Python, jamais vérifiées à l'exécution (voir [[Typing — Index des fiches]]). Pour des données externes non fiables — corps de requête API, fichier de configuration, saisie utilisateur — il faut une validation réelle : c'est le rôle de [[Pydantic — Index des fiches]], qui vérifie et convertit les types automatiquement. La dataclass sert aux données que le code produit et maîtrise déjà.
 
 ## Pour aller plus loin
 
-Voir [[OOP Python 08 — ABC & interfaces]] pour la place de `@dataclass` face au duck typing et aux `Protocol`, et [[Typing — Annotations de type — Index des fiches]] pour les annotations de type qui en sont le socle.
+Voir [[OOP Python 08 — ABC & interfaces]] pour la place de `@dataclass` face au duck typing et aux `Protocol`, et [[Typing — Index des fiches]] pour les annotations de type qui en sont le socle.
 
 Sources : [Les dataclasses en Python — Stéphane Robert](https://blog.stephane-robert.info/docs/developper/programmation/python/dataclasses/)

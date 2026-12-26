@@ -125,7 +125,7 @@ Environnement.PROD.upper()             # 'PRODUCTION'
 Pratique pour des noms d'environnement, des clés de configuration ou des libellés sérialisés en JSON — l'insertion dans une chaîne ou une réponse HTTP est transparente.
 
 > [!info] Avant Python 3.11
-> `StrEnum` n'existait pas ; on obtenait le même effet par héritage multiple : `class Environnement(str, Enum)`. Depuis 3.11, préférer `StrEnum` — plus explicite, mieux pris en charge par les type hints (voir [[Typing — Annotations de type — Index des fiches]]).
+> `StrEnum` n'existait pas ; on obtenait le même effet par héritage multiple : `class Environnement(str, Enum)`. Depuis 3.11, préférer `StrEnum` — plus explicite, mieux pris en charge par les type hints (voir [[Typing — Index des fiches]]).
 
 ## Flag et IntFlag : combiner des options par bits
 

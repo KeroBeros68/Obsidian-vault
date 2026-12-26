@@ -4,17 +4,17 @@
 
 ### Fondamentaux
 
-- [[Matplotlib 01 — Architecture]]
-- [[Matplotlib 02 — Graphiques de base]]
-- [[Matplotlib 03 — Mise en forme]]
-- [[Matplotlib 04 — Subplots & layouts]]
+- [[Matplotlib Seaborn 01 — Architecture]]
+- [[Matplotlib Seaborn 02 — Graphiques de base]]
+- [[Matplotlib Seaborn 03 — Mise en forme]]
+- [[Matplotlib Seaborn 04 — Subplots & layouts]]
 
 ### Intermédiaire
 
-- [[Seaborn 05 — Distributions]]
-- [[Seaborn 06 — Relations]]
-- [[Seaborn 07 — Catégorielles & heatmap]]
-- [[Seaborn 08 — Thèmes & styles]]
+- [[Matplotlib Seaborn 05 — Distributions]]
+- [[Matplotlib Seaborn 06 — Relations]]
+- [[Matplotlib Seaborn 07 — Catégorielles & heatmap]]
+- [[Matplotlib Seaborn 08 — Thèmes & styles]]
 
 ### Avancé
 

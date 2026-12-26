@@ -7,7 +7,7 @@
 - [[Bases Python — Index des fiches]]
 - [[OOP Python — Index des fiches]]
 - [[Générateurs — Index des fiches]]
-- [[Typing — Annotations de type — Index des fiches]]
+- [[Typing — Index des fiches]]
 - [[Déco — Index des fiches]]
 - [[asyncio — Index des fiches]]
 

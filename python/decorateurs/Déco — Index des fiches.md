@@ -32,7 +32,7 @@
 
 - [[Bases Python — Index des fiches]] ← prérequis : fonctions, scopes
 - [[OOP Python — Index des fiches]] ← prérequis : @property, @classmethod, @staticmethod
-- [[Typing — Annotations de type — Index des fiches]] ← prérequis : Callable, ParamSpec, TypeVar
+- [[Typing — Index des fiches]] ← prérequis : Callable, ParamSpec, TypeVar
 - [[Générateurs — Index des fiches]] ← prérequis : Générateurs 06 (send/throw) utilise @wraps
 - [[Pydantic — Index des fiches]] ← suite : @field_validator, @model_validator, @computed_field
 - [[Manques]] ← FastAPI (non couvert) — suite : décorateurs de routes @app.get/@app.post
