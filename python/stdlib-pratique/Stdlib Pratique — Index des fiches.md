@@ -12,6 +12,12 @@
 - [[Stdlib Pratique 03 — JSON, sérialisation & désérialisation]]
 - [[Stdlib Pratique 04 — YAML, PyYAML]]
 - [[Stdlib Pratique 05 — Logging, niveaux, handlers & getLogger]]
+- [[Stdlib Pratique 06 — datetime, création, arithmétique & fuseaux horaires]]
+
+### Avancé
+
+- [[Stdlib Pratique 07 — requests, HTTP client]]
+- [[Stdlib Pratique 08 — Jinja, moteur de templates]]
 
 ### Référence
 
@@ -22,4 +28,3 @@
 
 - [[Bases Python — Index des fiches]] ← prérequis : fonctions, gestion d'erreurs, context managers
 - [[Python — Home]] ← retour module Python
-- [[Manques]] → `requests`, `jinja` — bibliothèques tierces hors périmètre de ce module

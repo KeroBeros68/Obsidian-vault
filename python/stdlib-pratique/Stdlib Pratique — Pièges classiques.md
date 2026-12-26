@@ -66,6 +66,51 @@ Dans un module destiné à être importé ailleurs, toujours créer `logger = lo
 
 ---
 
+## 🪤 Piège 7 — Comparer un `datetime` naïf et un `datetime` aware
+
+```python
+naif = datetime.now()
+conscient = datetime.now(timezone.utc)
+naif < conscient   # ❌ TypeError: can't compare offset-naive and offset-aware datetimes
+```
+
+Mélanger les deux casse dès la première comparaison croisée — voir [[Stdlib Pratique 06 — datetime, création, arithmétique & fuseaux horaires]], rester en UTC *aware* partout évite le problème.
+
+---
+
+## 🪤 Piège 8 — Oublier `timeout` sur une requête HTTP
+
+```python
+requests.get("https://api-lente.exemple.com/")   # ❌ peut bloquer indéfiniment
+requests.get("https://api-lente.exemple.com/", timeout=5)   # ✅
+```
+
+Voir [[Stdlib Pratique 07 — requests, HTTP client]] — `timeout` doit être systématique, pas une option de confort.
+
+---
+
+## 🪤 Piège 9 — Ignorer un code 404/500 sans `raise_for_status()`
+
+```python
+reponse = requests.get("https://api.exemple.com/utilisateurs/999")
+donnees = reponse.json()   # ❌ traite un corps d'erreur comme une réponse normale
+```
+
+`requests` ne lève jamais d'exception sur un code d'erreur HTTP par défaut — voir [[Stdlib Pratique 07 — requests, HTTP client]], `raise_for_status()` ou une vérification explicite de `status_code` sont nécessaires.
+
+---
+
+## 🪤 Piège 10 — Gabarit Jinja sans `autoescape` produisant du HTML
+
+```python
+Template("Bonjour {{ nom }}").render(nom="<script>alert('xss')</script>")
+# ❌ sans autoescape, le script est inséré tel quel dans la sortie
+```
+
+Voir [[Stdlib Pratique 08 — Jinja, moteur de templates]] — `autoescape=True` est indispensable dès que la sortie est du HTML réellement servi à un navigateur.
+
+---
+
 ## Récapitulatif rapide
 
 | Piège | Solution |
@@ -76,3 +121,7 @@ Dans un module destiné à être importé ailleurs, toujours créer `logger = lo
 | `yaml.load()` sans Loader | `yaml.safe_load()` systématiquement |
 | `no`/`yes` interprété comme booléen | Guillemets explicites sur le texte ambigu |
 | `logging.info()` global dans un module | `logging.getLogger(__name__)` dans tout code réutilisable |
+| `datetime` naïf comparé à un aware | Rester en UTC *aware* partout |
+| `timeout` omis sur une requête HTTP | Toujours préciser `timeout=` |
+| Code d'erreur HTTP ignoré | `raise_for_status()` ou vérifier `status_code` |
+| Gabarit HTML sans `autoescape` | `autoescape=True` dès que la sortie est du HTML servi à un navigateur |
