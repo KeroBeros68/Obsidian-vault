@@ -32,6 +32,6 @@
 - [[Pthread — Index des fiches]] ← suite directe : threads dans un processus POSIX
 - [[Sockets — Index des fiches]] ← suite directe : un socket est un descripteur de fichier, voir [[Posix 04 — Descripteurs de fichiers]]
 - [[Concurrence C++ 07 — Signaux & std::signal]] ← équivalent C++ : `std::signal`, RAII et signaux, pattern `signalfd`
-- [[stdatomic — Index des fiches]] ← suite : opérations atomiques C11
-- [[Kernel Linux — Synchronisation]] ← suite avancée : `futex`, `clone(2)`, appels système bas niveau
+- [[stdatomic — Index des fiches]] ← suite : opérations atomiques C11 — non couvert, voir [[Manques]]
+- [[Kernel Linux — Synchronisation]] ← suite avancée : `futex`, `clone(2)`, appels système bas niveau — non couvert, voir [[Manques]]
 - [[C — Home]] ← retour module C
