@@ -19,6 +19,7 @@
 
 ### Utilitaires
 
+- [[Stdlib Pratique — Index des fiches]] ← fichiers, pathlib, JSON, YAML, logging — outillage standard du quotidien
 - [[Environnements — Index des fiches]] ← Conda, Jupyter — gérer son espace de travail Python
 - [[tqdm — Index des fiches]]
 - [[AST Python — Index des fiches]]
