@@ -4,7 +4,7 @@
 
 Modules absents référencés dans des fiches existantes ou représentant une continuation naturelle des parcours couverts. Classés par impact sur la navigation et la compréhension.
 
-**État du vault au 2026-12-01 :** 889 notes — Python (125 fiches), IA (139), DevOps (102), BDD (88), C++ (70), ML (4 fiches, nouveau domaine), Algo (40), C (48), Math (16), Linux (5), Regex (3)
+**État du vault au 2026-12-26 :** 949 notes — IA (188), Python (180), DevOps (145), BDD (111), C++ (107), C (67), Algo (55), Blockchain (38, nouveau domaine), Math (29), ML (11), Linux (8), Regex (5)
 
 > [!info] Mise à jour majeure
 > Le vault a beaucoup grossi depuis le dernier état des lieux (2026-07-02, 357 fiches) : domaine `cpp/` créé et achevé (70 fiches, 10 modules dont [[STL Conteneurs 08 — Combiner des hachages (hash_combine)]] ajoutée après coup), domaine `linux/` démarré, domaine `bdd/` créé de toutes pièces, `devops/` étendu (documentation, transfert-fichiers, serveurs web), `ia/` fortement enrichi (LiteLLM, Ollama, PydanticAI, Qdrant, MCP, DSPy, constrained decoding...). Ce fichier a été entièrement revérifié par scan des liens morts et des mentions `[[Manques]]` réelles plutôt que remis à jour à la main.
@@ -24,7 +24,7 @@ Modules absents référencés dans des fiches existantes ou représentant une co
 Wikilinks qui pointent vers une note inexistante, présents dans au moins une fiche réelle (hors template et exemples de code).
 
 ### FastAPI
-- **Liens morts dans :** Docker — Index (`[[Docker — Index des fiches]]`) ; Pydantic — Index ; Typing — Annotations de type — Index des fiches
+- **Liens morts dans :** Docker — Index (`[[Docker — Index des fiches]]`) ; Pydantic — Index ; Typing — Index des fiches
 - **Mentions via `[[Manques]]` dans :** asyncio — Index ; Déco — Index ; Secrets — Index (devops)
 - **Contenu attendu :** routing ASGI, path/query params, request body (Pydantic), réponses typées, middleware, dépendances (`Depends`), authentification JWT, `HTTPException`, background tasks, lifespan
 - **Parcours :** Typing → Pydantic → asyncio → **FastAPI** → SQLAlchemy → Secrets (intégration dans une app déployée)
