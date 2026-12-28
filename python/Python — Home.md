@@ -19,7 +19,9 @@
 
 ### Utilitaires
 
-- [[Stdlib Pratique — Index des fiches]] ← fichiers, pathlib, JSON, YAML, logging — outillage standard du quotidien
+- [[Stdlib Pratique — Index des fiches]] ← fichiers, pathlib, JSON, YAML, logging, datetime — bibliothèque standard du quotidien
+- [[requests — Index des fiches]] ← client HTTP : requêtes, erreurs, sessions, relances
+- [[Jinja — Index des fiches]] ← moteur de templates : HTML, fichiers de configuration
 - [[Outillage Python — Index des fiches]] ← venv, pyenv, pipx, Poetry, uv, linting, Ruff, packaging/PyPI — écosystème projet
 - [[Environnements — Index des fiches]] ← Conda, Jupyter — gérer son espace de travail Python
 - [[tqdm — Index des fiches]]

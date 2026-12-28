@@ -88,6 +88,6 @@ tokyo = paris.astimezone(ZoneInfo("Asia/Tokyo"))   # même instant, fuseau diff�
 - [[Stdlib Pratique 05 — Logging, niveaux, handlers & getLogger]] ← fiche précédente du module
 - [[Stdlib Pratique 03 — JSON, sérialisation & désérialisation]] ← lien : sérialiser une date (`isoformat()` + `default=`)
 - [[Bases Python 10 — Formatage des chaînes (f-strings, format specs, t-strings)]] ← lien : insérer un `strftime` directement dans une f-string
-- [[Stdlib Pratique 07 — requests, HTTP client]] ← suite
+- [[requests — Index des fiches]] ← suite : appeler une API HTTP (module dédié)
 
 Sources : [Manipuler les dates et heures en Python — Stéphane Robert](https://www.stephane-robert.info/docs/developper/programmation/python/datetime/)

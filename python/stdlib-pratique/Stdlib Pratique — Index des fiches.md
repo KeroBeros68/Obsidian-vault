@@ -1,5 +1,8 @@
 #python #stdlib-pratique #index
 
+> [!info] Périmètre
+> Modules de la bibliothèque standard, plus une seule exception : PyYAML (fiche 04), gardé ici car il forme une paire avec JSON (fiche 03). Les bibliothèques tierces plus larges ont leur propre module : [[requests — Index des fiches]], [[Jinja — Index des fiches]].
+
 ## Fiches disponibles
 
 ### Fondamentaux
@@ -14,11 +17,6 @@
 - [[Stdlib Pratique 05 — Logging, niveaux, handlers & getLogger]]
 - [[Stdlib Pratique 06 — datetime, création, arithmétique & fuseaux horaires]]
 
-### Avancé
-
-- [[Stdlib Pratique 07 — requests, HTTP client]]
-- [[Stdlib Pratique 08 — Jinja, moteur de templates]]
-
 ### Référence
 
 - [[Stdlib Pratique — Glossaire]]
@@ -27,4 +25,6 @@
 ## Prérequis & suite
 
 - [[Bases Python — Index des fiches]] ← prérequis : fonctions, gestion d'erreurs, context managers
+- [[requests — Index des fiches]] ← suite : client HTTP (module dédié)
+- [[Jinja — Index des fiches]] ← suite : moteur de templates (module dédié)
 - [[Python — Home]] ← retour module Python
