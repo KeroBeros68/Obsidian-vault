@@ -8,9 +8,15 @@
 - [[Regex 02 — grep, sed et awk en Bash]]
 - [[Regex 03 — Le module re en Python]]
 
+### Intermédiaire
+
+- [[Regex 04 — Gourmand vs paresseux, frontières & références arrière]]
+- [[Regex 05 — Python avancé (groupes nommés, finditer, verbose)]]
+
 ### Référence
 
 - [[Regex — Glossaire]]
+- [[Regex — Pièges classiques]]
 
 ## Prérequis & suite
 

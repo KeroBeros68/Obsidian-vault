@@ -93,4 +93,5 @@ hashtags = re.findall(r"#\w+", text)   # ['#Python', '#regex', '#coding']
 - [[Regex — Index des fiches]] ← retour à l'index du module
 - [[Regex 01 — Syntaxe et métacaractères]] ← prérequis : syntaxe des motifs utilisés ici
 - [[Regex 02 — grep, sed et awk en Bash]] ← les mêmes motifs appliqués en ligne de commande
+- [[Regex 04 — Gourmand vs paresseux, frontières & références arrière]] ← suite
 - [[Python — Home]] ← domaine Python plus large
