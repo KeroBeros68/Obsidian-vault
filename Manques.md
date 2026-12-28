@@ -4,7 +4,7 @@
 
 Modules absents référencés dans des fiches existantes ou représentant une continuation naturelle des parcours couverts. Classés par impact sur la navigation et la compréhension.
 
-**État du vault au 2026-12-26 :** 949 notes — IA (188), Python (180), DevOps (145), BDD (111), C++ (107), C (67), Algo (55), Blockchain (38, nouveau domaine), Math (29), ML (11), Linux (8), Regex (5)
+**État du vault au 2026-12-28 :** 1001 notes — Python (221), IA (191), DevOps (145), BDD (111), C++ (107), C (67), Algo (55), Blockchain (38), Math (29), ML (15), Linux (9), Regex (8)
 
 > [!info] Mise à jour majeure
 > Le vault a beaucoup grossi depuis le dernier état des lieux (2026-07-02, 357 fiches) : domaine `cpp/` créé et achevé (70 fiches, 10 modules dont [[STL Conteneurs 08 — Combiner des hachages (hash_combine)]] ajoutée après coup), domaine `linux/` démarré, domaine `bdd/` créé de toutes pièces, `devops/` étendu (documentation, transfert-fichiers, serveurs web), `ia/` fortement enrichi (LiteLLM, Ollama, PydanticAI, Qdrant, MCP, DSPy, constrained decoding...). Ce fichier a été entièrement revérifié par scan des liens morts et des mentions `[[Manques]]` réelles plutôt que remis à jour à la main.
@@ -16,6 +16,8 @@ Modules absents référencés dans des fiches existantes ou représentant une co
 > **2026-12-22/23 :** nouveau domaine `blockchain/` créé et achevé (motivé par `42-Tokenizer` — token ERC-20 + multisig sur Ethereum Sepolia) — 5 modules, 24 fiches : [[Blockchain Fondamentaux — Index des fiches]], [[Solidity — Index des fiches]], [[ERC-20 & OpenZeppelin — Index des fiches]], [[Multisig & Sécurité — Index des fiches]], [[Hardhat — Index des fiches]]. Le pattern proxy/upgradeable reste volontairement hors périmètre (voir P4).
 >
 > **2026-12-26 (suite au traitement du fichier `lien`) :** fiche [[Bases Python 11 — Gestionnaires de contexte (context managers)]] ajoutée dans `python/bases` (seul manque réel sur 19 liens vérifiés) ; fiche [[Bases Python 12 — Pattern matching (match-case)]] ajoutée dans `python/bases` ; nouveau module [[Stdlib Pratique — Index des fiches]] dans `python/` créé puis complété en une seule session (8 fiches — fichiers, pathlib, JSON, YAML, logging, datetime, requests, Jinja). Les trois derniers manques identifiés (`datetime`, `requests`, `jinja`) ont été traités juste après leur ajout en P4.
+>
+> **2026-12-27/28 :** nouveaux modules [[Outillage Python — Index des fiches]] (venv, pyenv, pipx, Poetry, uv, Ruff, packaging, Conda), [[click — Index des fiches]] et [[Rich & Textual — Index des fiches]] ; `ml/supervise` complété (évaluation, k-NN, arbres & forêts, Pièges classiques) ; `dev/regex` complété (fiches 04-05, Pièges classiques). Regroupements revus : `requests` et Jinja sortis de Stdlib Pratique en modules dédiés ([[requests — Index des fiches]], [[Jinja — Index des fiches]]), `python/environnements/` dissous (Conda → Outillage 09, nouveau module [[Jupyter — Index des fiches]]), prompting sorti de la racine `ia/` ([[Prompting — Index des fiches]]), fiches PydanticAI renumérotées à partir de 01.
 
 ---
 
