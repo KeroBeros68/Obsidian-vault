@@ -5,6 +5,7 @@
 ### Concepts & Outils
 
 - [[IA — Index des fiches]]
+- [[Prompting — Index des fiches]] ← formuler des prompts, techniques avancées (few-shot, chain of thought)
 
 ### RAG (Retrieval-Augmented Generation)
 

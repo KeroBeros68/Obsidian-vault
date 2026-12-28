@@ -40,7 +40,7 @@ Chaque modèle installé (voir [[Ollama 03 — Télécharger et gérer des modè
 
 ## Formuler de meilleures questions
 
-Les mêmes principes de formulation que pour n'importe quel LLM s'appliquent (voir [[IA 05 — L'art du prompt]]) : une question vague produit une réponse générique, une question contextualisée produit une réponse exploitable.
+Les mêmes principes de formulation que pour n'importe quel LLM s'appliquent (voir [[Prompting 01 — L'art du prompt]]) : une question vague produit une réponse générique, une question contextualisée produit une réponse exploitable.
 
 ```
 ❌ "Parle-moi de Python"

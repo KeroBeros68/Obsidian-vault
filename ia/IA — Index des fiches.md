@@ -11,8 +11,6 @@
 ### Utilisation & Outils
 
 - [[IA 04 — Les grands outils IA]]
-- [[IA 05 — L'art du prompt]]
-- [[IA 06 — Techniques avancées de prompting]]
 
 ### Référence
 
@@ -25,4 +23,5 @@
 - [[Algèbre linéaire — Index des fiches]] ← pour aller vers le ML théorique
 - [[NumPy — Index des fiches]] ← implémentation numérique
 - [[Pandas — Index des fiches]] ← manipulation des données
+- [[Prompting — Index des fiches]] ← suite : formuler des prompts efficaces (module dédié)
 - [[IA — Home]] ← retour module IA

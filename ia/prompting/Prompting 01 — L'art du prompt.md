@@ -1,4 +1,4 @@
-#ia #prompt #pratique #bases
+#ia #prompting #prompt #bases
 
 ## L'art du prompt
 
@@ -79,3 +79,9 @@ Génère 3 variantes dans ce format : [format exemple]
 
 > [!info] Itérer est normal
 > Un premier résultat moyen ne veut pas dire que l'outil est mauvais. Reformule, précise, corrige. Le prompting est un dialogue.
+
+## Prérequis & suite
+
+- [[Prompting — Index des fiches]] ← retour à l'index du module
+- [[IA 04 — Les grands outils IA]] ← prérequis : les outils auxquels s'adressent ces prompts
+- [[Prompting 02 — Techniques avancées]] ← suite

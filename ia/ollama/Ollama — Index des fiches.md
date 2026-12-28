@@ -22,7 +22,7 @@
 ## Prérequis & suite
 
 - [[IA — Index des fiches]] ← prérequis : comprendre les LLM en général
-- [[IA 05 — L'art du prompt]] ← prérequis : formuler de bonnes questions, transposable tel quel
+- [[Prompting 01 — L'art du prompt]] ← prérequis : formuler de bonnes questions, transposable tel quel
 - [[Transformers — Index des fiches]] ← alternative : charger un modèle via la librairie Hugging Face plutôt que via Ollama
 - [[LLMOps — Index des fiches]] ← suite logique : déployer une application construite autour d'un LLM local
 - [[IA — Home]] ← retour module IA

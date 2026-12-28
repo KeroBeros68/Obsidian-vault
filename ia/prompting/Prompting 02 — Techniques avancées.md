@@ -1,4 +1,4 @@
-#ia #prompt #avancé #techniques
+#ia #prompting #prompt #avancé
 
 ## Techniques avancées de prompting
 
@@ -148,3 +148,9 @@ Sois concret.
 
 > [!example] Exercice pratique
 > Prends un prompt faible que tu utilises souvent et réécris-le avec : Rôle + Contexte + Tâche + Format + Contraintes. Compare les deux résultats.
+
+## Prérequis & suite
+
+- [[Prompting — Index des fiches]] ← retour à l'index du module
+- [[Prompting 01 — L'art du prompt]] ← fiche précédente du module
+- [[DSPy — Index des fiches]] ← suite : optimiser des prompts de façon programmatique plutôt qu'à la main
