@@ -64,7 +64,7 @@ modèle_serpentard  = logistique(classe == "Serpentard"   vs reste)
 
 ## Évaluer un classificateur
 
-Contrairement à la régression, le R² n'a pas de sens ici. Les métriques de base sont le **taux de bonne classification** (accuracy) et, plus fines, la précision et le rappel par classe — indispensables dès que les classes sont déséquilibrées.
+Contrairement à la régression, le R² n'a pas de sens ici. Les métriques de base sont le **taux de bonne classification** (accuracy) et, plus fines, la précision et le rappel par classe — indispensables dès que les classes sont déséquilibrées. Voir [[Supervisé 03 — Évaluer un modèle (métriques & validation)]].
 
 ## Prérequis & suite
 
@@ -72,4 +72,4 @@ Contrairement à la régression, le R² n'a pas de sens ici. Les métriques de b
 - [[Supervisé 01 — Régression linéaire]] ← prérequis (gradient descent, hyperplan, frontière linéaire)
 - [[ML Fondamentaux 03 — Types d'apprentissage]] ← prérequis (apprentissage supervisé, régression vs classification)
 - [[Probabilites 10 — Mise à l'échelle (min-max & standardisation)]] ← prérequis (preprocessing avant entraînement)
-- [[Manques]] → k-NN, arbres/forêts aléatoires, métriques précision/rappel/F1 détaillées — suites non couvertes
+- [[Supervisé 03 — Évaluer un modèle (métriques & validation)]] ← suite : précision, rappel, F1 et validation croisée en détail

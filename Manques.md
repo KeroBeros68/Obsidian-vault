@@ -115,15 +115,14 @@ Pas de lien mort littéral, mais mentionnées via `[[Manques]]` dans plusieurs f
 - **Contenu attendu :** TLS, rôles, moindre privilège, `mysqldump` avancé, `mysqlsh`, PITR via binlog — dimensionnement fin (buffer pool, connexions, slow query log) déjà partiellement couvert par MySQL 11
 - **Parcours :** MySQL 10-20 → **Sécurisation & Sauvegarde avancées**
 
-### Domaine `ml/` — suite (non supervisé, deep learning, classification avancée)
+### Domaine `ml/` — suite (non supervisé, deep learning, boosting)
 - **Contexte :** les 7 pages identifiées dans `lien` (cours MLOps de stephane-robert.info) sont désormais toutes traitées — [[Environnements — Index des fiches]] (`python/`), [[ML Fondamentaux — Index des fiches]] et [[Supervisé — Index des fiches]] (`ml/`). [[Supervisé 02 — Régression logistique]] ajoutée après coup (2026-12), motivée par le repo `42-DSLR` de l'utilisateur. Les suites ci-dessous sont les continuations naturelles, pas encore sourcées.
 - **Mentionné via `[[Manques]]` dans :** Supervisé — Index des fiches ; ML — Home
 - **Contenu attendu :**
-  - `ml/supervise/` : k-NN, arbres/forêts aléatoires, métriques précision/rappel/F1 détaillées — la régression logistique (classification binaire de base) est désormais couverte
+  - `ml/supervise/` : gradient boosting (XGBoost, LightGBM) — k-NN, arbres/forêts aléatoires et métriques/validation croisée sont couverts depuis le 2026-12-28 (Supervisé 03-05)
   - `ml/non-supervise/` : clustering (k-means, méthode du coude, coefficient de silhouette) — pages de la source pas encore publiées au 2026-10-17
   - `ml/deep-learning/` : réseaux de neurones, PyTorch — idem, modules optionnels pas encore publiés
-- **Parcours :** [[Supervisé — Index des fiches]] → **k-NN / arbres** → **ml/non-supervise** → **ml/deep-learning**
-- **Note :** `ml/supervise/` n'a toujours pas de `Pièges classiques` — dette de migration connue, pas de rattrapage planifié (voir `_template_categorie.md`).
+- **Parcours :** [[Supervisé — Index des fiches]] → **boosting** → **ml/non-supervise** → **ml/deep-learning**
 
 ---
 
@@ -170,7 +169,7 @@ Guides annoncés par une source mais non couverts, cités dans une seule fiche �
 | Chainlit | 🟡 P3 | 1 mention |
 | Flux dans les réseaux | 🟡 P3 | 1 mention |
 | MySQL sécurisation & sauvegarde avancées | 🟡 P3 | 3 mentions (« guide Sécurisation ») |
-| Domaine `ml/` — non supervisé, deep learning, classification avancée | 🟡 P3 | 2 mentions (Supervisé — Index, ML — Home) |
+| Domaine `ml/` — non supervisé, deep learning, boosting | 🟡 P3 | 2 mentions (Supervisé — Index, ML — Home) |
 | LlamaIndex | 🔵 P4 | Cité 15+ fois, jamais flaggé comme manque |
 | LiteLLM suite avancée | 🔵 P4 | 2 mentions |
 | Ollama intégration Python | 🔵 P4 | 2 mentions |

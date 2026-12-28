@@ -11,7 +11,7 @@
 
 ### Apprentissage supervisé
 
-- [[Supervisé — Index des fiches]] ← ✅ démarré — régression linéaire
+- [[Supervisé — Index des fiches]] ← régressions linéaire & logistique, évaluation, k-NN, arbres & forêts aléatoires
 
 ### À venir *(pages pas encore publiées par la source au 2026-10-17)*
 

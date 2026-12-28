@@ -100,4 +100,4 @@ Le code `scikit-learn` est **identique** entre les deux cas — seul `X` change 
 - [[Pandas 10 — Préparation ML]] ← prérequis (`train_test_split`, normalisation)
 - [[Probabilites 10 — Mise à l'échelle (min-max & standardisation)]] ← complément (preprocessing avant entraînement)
 - [[Environnements 03 — Premier notebook Jupyter]] ← prérequis (graine aléatoire, reproductibilité)
-- [[Manques]] → classification, k-NN, arbres/forêts — suites logiques non couvertes
+- [[Supervisé 02 — Régression logistique]] ← suite : passer de la régression à la classification
