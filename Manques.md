@@ -142,6 +142,7 @@ Guides annoncés par une source mais non couverts, cités dans une seule fiche �
 | **Programmation dynamique** | Home.md (parcours transversal, pas de lien mort actif) | Mémoïsation, bottom-up, sac à dos, LCS, edit distance |
 | **I/O fichiers en C (`FILE*`)** | Aucune mention active actuellement | `fopen`/`fclose`, `fread`/`fwrite`, `FILE*` vs `int fd` |
 | **Calcul différentiel** | Aucune mention active actuellement | Dérivées, gradient, jacobien — prérequis `ml/deep-learning` |
+| **AST Python — usages avancés** | AST Python — Index (module à une seule fiche) | `ast.walk`, `NodeTransformer` appliqué (réécriture de code, codemods), écrire un petit linter maison — lien naturel avec [[Outillage Python 07 — Ruff]] |
 | **Simplex / Value / Worley noise** | Bruit Procédural — Index | Alternatives au bruit de Perlin, citées en aperçu dans [[Bruit Procédural 01 — Perlin Noise]] |
 | **Équations polynomiales — degré ≥ 3** | Équations polynomiales — Index ; Équations polynomiales 02 | Résolution par factorisation (racine évidente, division polynomiale), motivée par le bonus du repo `42-ComputorV1` |
 | **Nombres complexes — arithmétique générale** | Équations polynomiales — Index ; Équations polynomiales 02 | Forme algébrique/trigonométrique, module/argument, opérations — ici seule la racine carrée d'un négatif est introduite, pas l'arithmétique complexe complète |
@@ -180,6 +181,7 @@ Guides annoncés par une source mais non couverts, cités dans une seule fiche �
 | Programmation dynamique | 🔵 P4 | Parcours Home.md uniquement |
 | I/O fichiers en C | 🔵 P4 | Aucune mention active |
 | Calcul différentiel | 🔵 P4 | Aucune mention active |
+| AST Python — usages avancés | 🔵 P4 | Module à une seule fiche (AST Python — Index) |
 | Simplex / Value / Worley noise | 🔵 P4 | Cités en aperçu dans Bruit Procédural 01 |
 | Équations polynomiales — degré ≥ 3 | 🔵 P4 | 2 mentions (Équations polynomiales — Index, fiche 02) |
 | Nombres complexes — arithmétique générale | 🔵 P4 | 2 mentions (Équations polynomiales — Index, fiche 02) |

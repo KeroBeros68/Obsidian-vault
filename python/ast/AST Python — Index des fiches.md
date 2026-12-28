@@ -17,4 +17,5 @@
 - [[Bases Python — Index des fiches]] ← prérequis : fonctions, classes, modules
 - [[Déco — Index des fiches]] ← lien : les décorateurs sont visibles dans l'AST comme des nœuds `decorator_list`
 - [[Typing — Index des fiches]] ← lien : les annotations sont des nœuds `annotation` dans l'AST
+- [[Manques]] → `ast.walk`, `NodeTransformer` appliqué, linter maison — suites non couvertes
 - [[Python — Home]] ← retour module Python
