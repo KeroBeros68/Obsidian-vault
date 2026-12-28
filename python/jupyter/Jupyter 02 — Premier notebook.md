@@ -1,4 +1,4 @@
-#python #environnements #jupyter #notebook #pratique
+#python #jupyter #notebook #pratique
 
 ## Vérifier l'installation et lancer Jupyter
 
@@ -97,6 +97,7 @@ jupyter nbconvert --to notebook --execute mon-premier-notebook.ipynb --output ex
 
 ## Prérequis & suite
 
-- [[Environnements — Index des fiches]] ← retour à l'index du module
-- [[Environnements 02 — Jupyter — architecture & écosystème]] ← précédent
-- [[Environnements 01 — Conda & environnements reproductibles]] ← prérequis (activer l'environnement avant de lancer Jupyter)
+- [[Jupyter — Index des fiches]] ← retour à l'index du module
+- [[Jupyter 01 — Architecture & écosystème]] ← fiche précédente du module
+- [[Outillage Python 09 — Conda & environnements reproductibles]] ← prérequis (activer l'environnement avant de lancer Jupyter)
+- [[Python — Home]] ← retour module Python

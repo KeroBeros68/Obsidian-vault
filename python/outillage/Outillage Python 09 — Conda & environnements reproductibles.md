@@ -1,4 +1,4 @@
-#python #environnements #conda #reproductibilite
+#python #outillage #conda #reproductibilite
 
 ## Le problème que conda résout
 
@@ -112,5 +112,7 @@ conda create -n data --file data-linux-64.txt
 
 ## Prérequis & suite
 
-- [[Environnements — Index des fiches]] ← retour à l'index du module
-- [[Environnements 02 — Jupyter — architecture & écosystème]] ← suite logique
+- [[Outillage Python — Index des fiches]] ← retour à l'index du module
+- [[Outillage Python 01 — Environnements virtuels (venv)]] ← lien : venv isole les paquets Python, conda isole aussi l'interpréteur et les dépendances non-Python
+- [[Outillage Python 05 — uv]] ← lien : alternative quand aucune dépendance non-Python n'est nécessaire
+- [[Jupyter 01 — Architecture & écosystème]] ← suite : lancer des notebooks dans un environnement conda

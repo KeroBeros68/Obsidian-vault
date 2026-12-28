@@ -90,7 +90,7 @@ Ces rôles fonctionnent en chaîne — les frontières exactes varient selon l'o
 |---|---|
 | `pandas` / `NumPy` | Manipulation de données — voir [[Pandas — Index des fiches]], [[NumPy — Index des fiches]] |
 | `scikit-learn` | ML classique |
-| Jupyter | Analyse interactive — voir [[Environnements 02 — Jupyter — architecture & écosystème]] |
+| Jupyter | Analyse interactive — voir [[Jupyter 01 — Architecture & écosystème]] |
 | `matplotlib` / `seaborn` | Visualisation — voir [[Matplotlib & Seaborn — Index des fiches]] |
 
 ## Prérequis & suite

@@ -61,6 +61,46 @@ PyPI refuse tout ré-upload sous un numéro de version déjà existant, même po
 
 ---
 
+## 🪤 Piège 8 — `curl | bash` sans vérifier le hash
+
+```bash
+curl -fsSL https://exemple.com/install.sh | bash   # ❌ exécute à l'aveugle, sans vérification
+```
+
+Télécharger, vérifier le SHA-256, puis exécuter — voir [[Outillage Python 09 — Conda & environnements reproductibles]].
+
+---
+
+## 🪤 Piège 9 — Créer un environnement sans épingler les versions
+
+```bash
+conda create -n data numpy pandas   # ⚠️ versions "dernière disponible au moment de l'exécution"
+```
+
+`numpy=2.5.4 pandas=3.0.6` pour une reproductibilité réelle — voir [[Outillage Python 09 — Conda & environnements reproductibles]].
+
+---
+
+## 🪤 Piège 10 — Oublier `source activate` dans un nouveau terminal
+
+```bash
+conda activate data   # ❌ CondaError: Run 'conda init' before 'conda activate'
+```
+
+`source "$HOME/miniforge3/bin/activate"` à refaire dans chaque nouveau terminal — voir [[Outillage Python 09 — Conda & environnements reproductibles]].
+
+---
+
+## 🪤 Piège 11 — Partager un `environment.yml` avec la ligne `prefix:`
+
+```yaml
+prefix: /home/alice/miniforge3/envs/data   # ⚠️ chemin local, sans intérêt pour un autre utilisateur
+```
+
+Retirer cette ligne avant de committer ou partager le fichier — voir [[Outillage Python 09 — Conda & environnements reproductibles]].
+
+---
+
 ## Récapitulatif rapide
 
 | Piège | Solution |
@@ -72,3 +112,7 @@ PyPI refuse tout ré-upload sous un numéro de version déjà existant, même po
 | `pipx` pour une dépendance de projet | `pipx` = outils CLI, `venv`/Poetry/uv = dépendances importées |
 | Lock file non commité | `poetry.lock`/`uv.lock` dans le dépôt, jamais dans `.gitignore` |
 | Republier une version PyPI existante | Incrémenter la version avant chaque publication |
+| `curl \| bash` sans vérification | Vérifier le SHA-256 avant d'exécuter |
+| Environnement sans versions épinglées | `paquet=version` systématiquement |
+| `conda activate` sans activation préalable | `source .../activate` dans chaque nouveau terminal |
+| `environment.yml` partagé avec `prefix:` | Retirer la ligne avant de partager |

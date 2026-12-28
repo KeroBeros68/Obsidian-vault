@@ -16,6 +16,6 @@
 ## Prérequis & suite
 
 - [[ML — Home]] ← retour à l'accueil du domaine ML
-- [[Environnements — Index des fiches]] ← prérequis (poste de travail Conda/Jupyter)
+- [[Jupyter — Index des fiches]] ← prérequis (poste de travail Conda/Jupyter)
 - [[Supervisé — Index des fiches]] ← suite logique
 - [[Home]] ← retour à l'accueil du vault

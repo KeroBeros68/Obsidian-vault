@@ -1,7 +1,7 @@
 #ml #home #index
 
 > [!info] Domaine en construction
-> Créé le 2026-12-01 à partir d'un cours ML structuré (source : `lien`, stephane-robert.info). 4 des 7 pages identifiées sont traitées ici ; les 3 autres (Conda, Jupyter, premier notebook) ont été rattachées à [[Environnements — Index des fiches]] dans `python/`, car génériques à tout usage Python, pas spécifiques au ML.
+> Créé le 2026-12-01 à partir d'un cours ML structuré (source : `lien`, stephane-robert.info). 4 des 7 pages identifiées sont traitées ici ; les 3 autres (Conda, Jupyter, premier notebook) ont été rattachées à `python/` ([[Outillage Python 09 — Conda & environnements reproductibles]] et [[Jupyter — Index des fiches]]), car génériques à tout usage Python, pas spécifiques au ML.
 
 ## Modules disponibles
 
@@ -21,12 +21,13 @@
 ## Parcours recommandé
 
 ```
-Environnements (Conda/Jupyter, python/) → ML Fondamentaux → Supervisé → (Non supervisé) → (Deep Learning)
+Conda + Jupyter (python/) → ML Fondamentaux → Supervisé → (Non supervisé) → (Deep Learning)
 ```
 
 ## Prérequis & suite
 
-- [[Environnements — Index des fiches]] ← prérequis (poste de travail Conda/Jupyter)
+- [[Jupyter — Index des fiches]] ← prérequis (notebooks)
+- [[Outillage Python 09 — Conda & environnements reproductibles]] ← prérequis (environnement conda)
 - [[NumPy — Index des fiches]] ← prérequis (calcul numérique)
 - [[Pandas — Index des fiches]] ← prérequis/complément, notamment [[Pandas 10 — Préparation ML]]
 - [[Probabilites 10 — Mise à l'échelle (min-max & standardisation)]] ← prérequis (preprocessing)

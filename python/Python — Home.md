@@ -22,8 +22,8 @@
 - [[Stdlib Pratique — Index des fiches]] ← fichiers, pathlib, JSON, YAML, logging, datetime — bibliothèque standard du quotidien
 - [[requests — Index des fiches]] ← client HTTP : requêtes, erreurs, sessions, relances
 - [[Jinja — Index des fiches]] ← moteur de templates : HTML, fichiers de configuration
-- [[Outillage Python — Index des fiches]] ← venv, pyenv, pipx, Poetry, uv, linting, Ruff, packaging/PyPI — écosystème projet
-- [[Environnements — Index des fiches]] ← Conda, Jupyter — gérer son espace de travail Python
+- [[Outillage Python — Index des fiches]] ← venv, pyenv, pipx, Conda, Poetry, uv, linting, Ruff, packaging/PyPI — écosystème projet
+- [[Jupyter — Index des fiches]] ← notebooks : architecture, kernel, premier notebook reproductible
 - [[tqdm — Index des fiches]]
 - [[AST Python — Index des fiches]]
 - [[fire — Index des fiches]] ← CLI par inspection de signature
@@ -43,7 +43,7 @@ Langage   : Bases → OOP → Générateurs → Typing → Décorateurs → asyn
 
 Données   : Bases → NumPy → Pandas → Matplotlib / Seaborn
 
-IA        : Environnements (Conda/Jupyter) → NumPy → Pandas → ML (scikit-learn, manquant)
+IA        : Conda + Jupyter → NumPy → Pandas → ML (domaine ml/)
 ```
 
 ## Prérequis & suite

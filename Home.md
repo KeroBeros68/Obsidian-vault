@@ -46,7 +46,7 @@
 ```
 API Python   : Bases Python → OOP → Typing → Décorateurs → asyncio → Pydantic → FastAPI → SQLAlchemy
 
-Data / ML    : Bases Python → NumPy → Pandas → Algèbre linéaire → Environnements → ML Fondamentaux → Supervisé
+Data / ML    : Bases Python → NumPy → Pandas → Algèbre linéaire → Conda + Jupyter → ML Fondamentaux → Supervisé
 
 IA & Agents  : IA 01-03 → RAG → Agents → MCP → Fine-tuning
 

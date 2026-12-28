@@ -53,7 +53,7 @@ print("RMSE :", np.sqrt(mean_squared_error(y_test, y_pred)))
 ```
 
 > [!tip] `random_state` fixe le hasard — comme une graine de génération aléatoire
-> `random_state=2026` garantit que `make_regression` et `train_test_split` produisent exactement les mêmes données à chaque exécution — même principe que la graine vue en [[Environnements 03 — Premier notebook Jupyter]] pour un graphique reproductible. Sans cette fixation, deux exécutions donneraient des coefficients légèrement différents, rendant impossible toute comparaison fiable.
+> `random_state=2026` garantit que `make_regression` et `train_test_split` produisent exactement les mêmes données à chaque exécution — même principe que la graine vue en [[Jupyter 02 — Premier notebook]] pour un graphique reproductible. Sans cette fixation, deux exécutions donneraient des coefficients légèrement différents, rendant impossible toute comparaison fiable.
 
 > [!warning] Toujours évaluer sur `X_test`, jamais sur `X_train`
 > Rappel de [[ML Fondamentaux — Pièges classiques]] : évaluer un modèle sur les données qui ont servi à l'entraîner mesure sa capacité à mémoriser, pas à généraliser. `y_pred` ci-dessus est calculé sur `X_test`, des données que le modèle n'a jamais vues pendant `fit()`.
@@ -99,5 +99,5 @@ Le code `scikit-learn` est **identique** entre les deux cas — seul `X` change 
 - [[ML Fondamentaux 03 — Types d'apprentissage]] ← prérequis (apprentissage supervisé, régression vs classification)
 - [[Pandas 10 — Préparation ML]] ← prérequis (`train_test_split`, normalisation)
 - [[Probabilites 10 — Mise à l'échelle (min-max & standardisation)]] ← complément (preprocessing avant entraînement)
-- [[Environnements 03 — Premier notebook Jupyter]] ← prérequis (graine aléatoire, reproductibilité)
+- [[Jupyter 02 — Premier notebook]] ← prérequis (graine aléatoire, reproductibilité)
 - [[Supervisé 02 — Régression logistique]] ← suite : passer de la régression à la classification

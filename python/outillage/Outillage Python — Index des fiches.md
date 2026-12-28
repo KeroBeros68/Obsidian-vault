@@ -7,6 +7,7 @@
 - [[Outillage Python 01 — Environnements virtuels (venv)]]
 - [[Outillage Python 02 — pyenv]]
 - [[Outillage Python 03 — pipx]]
+- [[Outillage Python 09 — Conda & environnements reproductibles]]
 
 ### Gestion de dépendances
 
@@ -31,4 +32,5 @@
 
 - [[Bases Python — Index des fiches]] ← prérequis : modules et imports
 - [[Stdlib Pratique — Index des fiches]] ← module complémentaire : outillage de la bibliothèque standard plutôt que de l'écosystème projet
+- [[Jupyter — Index des fiches]] ← lien : notebooks, souvent lancés dans un environnement conda
 - [[Python — Home]] ← retour module Python

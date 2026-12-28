@@ -63,5 +63,5 @@ Ce cycle est identique quel que soit l'algorithme utilisé derrière — seule l
 ## Prérequis & suite
 
 - [[ML Fondamentaux — Index des fiches]] ← retour à l'index du module
-- [[Environnements — Index des fiches]] ← prérequis (poste de travail)
+- [[Jupyter — Index des fiches]] ← prérequis (poste de travail : notebooks, environnement conda)
 - [[ML Fondamentaux 02 — Data Science, ML, IA & Deep Learning]] ← suite logique

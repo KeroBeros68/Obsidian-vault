@@ -1,4 +1,4 @@
-#python #environnements #jupyter #notebook
+#python #jupyter #notebook #architecture
 
 ## Qu'est-ce que Jupyter
 
@@ -30,7 +30,7 @@ Résultat ──────────────────→ remonte jusq
 > Une variable créée dans une cellule reste disponible dans les suivantes — le kernel maintient un état mémoire continu. Redémarrer le kernel repart d'un état propre ; c'est la première chose à essayer quand un notebook se comporte de façon incohérente.
 
 > [!warning] Le kernel est l'interpréteur Python d'un environnement conda précis
-> Le kernel actif correspond à l'environnement conda dans lequel Jupyter (via le paquet `ipykernel`) a été installé — il apparaît dans l'interface comme « Python 3 (ipykernel) ». Si un `import` fonctionne dans un terminal mais échoue dans le notebook, c'est presque toujours que le kernel pointe vers un environnement différent de celui attendu — voir [[Environnements 01 — Conda & environnements reproductibles]].
+> Le kernel actif correspond à l'environnement conda dans lequel Jupyter (via le paquet `ipykernel`) a été installé — il apparaît dans l'interface comme « Python 3 (ipykernel) ». Si un `import` fonctionne dans un terminal mais échoue dans le notebook, c'est presque toujours que le kernel pointe vers un environnement différent de celui attendu — voir [[Outillage Python 09 — Conda & environnements reproductibles]].
 
 ## L'écosystème Jupyter
 
@@ -59,6 +59,6 @@ Résultat ──────────────────→ remonte jusq
 
 ## Prérequis & suite
 
-- [[Environnements — Index des fiches]] ← retour à l'index du module
-- [[Environnements 01 — Conda & environnements reproductibles]] ← précédent
-- [[Environnements 03 — Premier notebook Jupyter]] ← suite logique, mise en pratique
+- [[Jupyter — Index des fiches]] ← retour à l'index du module
+- [[Outillage Python 09 — Conda & environnements reproductibles]] ← prérequis : l'environnement qui alimente le kernel
+- [[Jupyter 02 — Premier notebook]] ← suite logique, mise en pratique
