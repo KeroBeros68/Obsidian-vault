@@ -49,6 +49,6 @@ Ce modèle devient le `output_type` de l'agent. Dès lors, `agent.run_sync(...)`
 
 ## Pour aller plus loin
 
-Comment PydanticAI obtient-il cette structure du modèle ? Voir [[PydanticAI 01 — Sortie structurée (Tool, Native, Prompted)]] pour les trois mécanismes possibles et lequel choisir selon le modèle utilisé.
+Comment PydanticAI obtient-il cette structure du modèle ? Voir [[PydanticAI 02 — Sortie structurée (Tool, Native, Prompted)]] pour les trois mécanismes possibles et lequel choisir selon le modèle utilisé.
 
 Sources : [Agents typés avec PydanticAI — Stéphane Robert](https://blog.stephane-robert.info/docs/developper/programmation/python/agents-pydanticai/)

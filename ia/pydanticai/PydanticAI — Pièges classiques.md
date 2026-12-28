@@ -13,7 +13,7 @@ agent = Agent(modele_3b, output_type=Synthese, output_mode="prompted")
 ```
 
 > [!warning] Chercher au mauvais endroit fait perdre des heures
-> En Tool Output, un échec vient du schéma de l'outil de sortie ou de la capacité du modèle à l'appeler correctement. En Native Output, il vient du support (souvent absent) du modèle. En Prompted Output, il vient du prompt ou du parsing. Identifier le mode actif avant de déboguer. Voir [[PydanticAI 01 — Sortie structurée (Tool, Native, Prompted)]].
+> En Tool Output, un échec vient du schéma de l'outil de sortie ou de la capacité du modèle à l'appeler correctement. En Native Output, il vient du support (souvent absent) du modèle. En Prompted Output, il vient du prompt ou du parsing. Identifier le mode actif avant de déboguer. Voir [[PydanticAI 02 — Sortie structurée (Tool, Native, Prompted)]].
 
 ---
 
@@ -33,7 +33,7 @@ def lister_releases(ctx: RunContext[Deps], depot: str) -> list[dict]:
     return recuperer_releases(ctx.deps.client, depot)
 ```
 
-> [!tip] Voir [[PydanticAI 02 — Dépendances, outils et ModelRetry]]
+> [!tip] Voir [[PydanticAI 03 — Dépendances, outils et ModelRetry]]
 > Un agent dont les outils dépendent d'un état global ne peut pas être testé isolément (impossible d'injecter un client factice) ni réutilisé avec une configuration différente sans modifier le code.
 
 ---
@@ -68,7 +68,7 @@ def test_agent():
     resultat = agent.run_sync("Résume astral-sh/uv", deps=Deps(client=httpx.Client()))
     assert resultat.output.derniere_version  # dépend du réseau ET du modèle
 
-# ✅ Séparer logique métier, retry, et sortie typée (voir PydanticAI 02)
+# ✅ Séparer logique métier, retry, et sortie typée (voir PydanticAI 03)
 def test_lister_releases_format_invalide():
     with pytest.raises(ModelRetry):
         lister_releases(ctx_factice, depot="pas-de-slash")  # sans réseau ni modèle

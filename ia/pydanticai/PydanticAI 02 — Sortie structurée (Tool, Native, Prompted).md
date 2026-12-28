@@ -2,7 +2,7 @@
 
 ## Trois façons d'obtenir une structure du modèle
 
-[[PydanticAI 00 — Qu'est-ce que PydanticAI]] montre que la sortie d'un agent est un modèle Pydantic garanti. Pour l'obtenir, PydanticAI dispose de trois mécanismes distincts — les confondre, ou choisir le mauvais pour un modèle donné, coûte des heures de débogage.
+[[PydanticAI 01 — Qu'est-ce que PydanticAI]] montre que la sortie d'un agent est un modèle Pydantic garanti. Pour l'obtenir, PydanticAI dispose de trois mécanismes distincts — les confondre, ou choisir le mauvais pour un modèle donné, coûte des heures de débogage.
 
 | Mode | Mécanisme | Support | Fiabilité | Pour un modèle local |
 |---|---|---|---|---|
@@ -28,6 +28,6 @@ Le **Prompted Output** fonctionne avec n'importe quel modèle, y compris ceux sa
 
 ## Pour aller plus loin
 
-Une fois la sortie typée acquise, la suite logique est d'alimenter l'agent en ressources externes sans variables globales — voir [[PydanticAI 02 — Dépendances, outils et ModelRetry]].
+Une fois la sortie typée acquise, la suite logique est d'alimenter l'agent en ressources externes sans variables globales — voir [[PydanticAI 03 — Dépendances, outils et ModelRetry]].
 
 Sources : [Agents typés avec PydanticAI — Stéphane Robert](https://blog.stephane-robert.info/docs/developper/programmation/python/agents-pydanticai/)

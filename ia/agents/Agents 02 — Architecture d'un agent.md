@@ -134,7 +134,7 @@ def agent(question: str, max_tours: int = 6) -> tuple[str, list[str]]:
 `memoire` est la Mémoire, `appeler_llm` déclenche le Reason, la boucle `for appel in appels` est l'Act, et le `memoire.append` du résultat est l'Observe. `max_tours` est le guardrail qui borne l'orchestrateur : sans lui, un agent qui n'aboutit pas tournerait, et facturerait, sans fin.
 
 > [!tip] Un framework ne change pas la boucle, il l'outille
-> LangChain, LangGraph, [[PydanticAI 00 — Qu'est-ce que PydanticAI|PydanticAI]] ou CrewAI font tous tourner, sous des abstractions différentes, exactement cette boucle Reason → Act → Observe. La comprendre une fois en Python pur permet de comprendre n'importe lequel d'entre eux — PydanticAI y ajoute surtout une sortie typée garantie et l'injection de dépendances, là où cette boucle à la main renvoie une simple chaîne de caractères.
+> LangChain, LangGraph, [[PydanticAI 01 — Qu'est-ce que PydanticAI|PydanticAI]] ou CrewAI font tous tourner, sous des abstractions différentes, exactement cette boucle Reason → Act → Observe. La comprendre une fois en Python pur permet de comprendre n'importe lequel d'entre eux — PydanticAI y ajoute surtout une sortie typée garantie et l'injection de dépendances, là où cette boucle à la main renvoie une simple chaîne de caractères.
 
 ## Le system prompt d'un agent
 

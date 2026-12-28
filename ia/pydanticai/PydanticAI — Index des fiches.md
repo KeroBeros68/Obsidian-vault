@@ -4,12 +4,12 @@
 
 ### Fondamentaux
 
-- [[PydanticAI 00 — Qu'est-ce que PydanticAI]]
-- [[PydanticAI 01 — Sortie structurée (Tool, Native, Prompted)]]
+- [[PydanticAI 01 — Qu'est-ce que PydanticAI]]
+- [[PydanticAI 02 — Sortie structurée (Tool, Native, Prompted)]]
 
 ### Pratique
 
-- [[PydanticAI 02 — Dépendances, outils et ModelRetry]]
+- [[PydanticAI 03 — Dépendances, outils et ModelRetry]]
 
 ### Référence
 

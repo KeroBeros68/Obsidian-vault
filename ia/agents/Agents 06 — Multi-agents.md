@@ -173,7 +173,7 @@ class EtatRedaction(TypedDict):
 
 ### Un agent avec sortie structurée pour un verdict exploitable
 
-Le fact-checker mérite une attention particulière : son verdict doit être exploitable par le superviseur, pas un paragraphe à interpréter. On lui impose une sortie structurée (voir [[PydanticAI 00 — Qu'est-ce que PydanticAI]] pour ce même principe, ici via `with_structured_output` — voir [[LC 03 — LLM et Chat Models]]).
+Le fact-checker mérite une attention particulière : son verdict doit être exploitable par le superviseur, pas un paragraphe à interpréter. On lui impose une sortie structurée (voir [[PydanticAI 01 — Qu'est-ce que PydanticAI]] pour ce même principe, ici via `with_structured_output` — voir [[LC 03 — LLM et Chat Models]]).
 
 ```python
 from typing import Literal

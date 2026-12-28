@@ -14,7 +14,7 @@ class Deps:
     client: httpx.Client
 ```
 
-L'agent se déclare avec ses quatre paramètres (voir [[PydanticAI 00 — Qu'est-ce que PydanticAI]]), et le budget de retries couvre à la fois les outils et la sortie :
+L'agent se déclare avec ses quatre paramètres (voir [[PydanticAI 01 — Qu'est-ce que PydanticAI]]), et le budget de retries couvre à la fois les outils et la sortie :
 
 ```python
 agent = Agent(
@@ -79,7 +79,7 @@ Deux des trois contrôles ne dépendent d'aucun modèle — c'est la même disci
 
 | Symptôme | Cause probable | Solution |
 |---|---|---|
-| `UnexpectedModelBehavior: Exceeded maximum output retries` | Le modèle ne produit pas une sortie valide | Augmenter `retries` ; si besoin, passer en Prompted Output (voir [[PydanticAI 01 — Sortie structurée (Tool, Native, Prompted)]]) |
+| `UnexpectedModelBehavior: Exceeded maximum output retries` | Le modèle ne produit pas une sortie valide | Augmenter `retries` ; si besoin, passer en Prompted Output (voir [[PydanticAI 02 — Sortie structurée (Tool, Native, Prompted)]]) |
 | `Agent(output_retries=...)` signalé comme déprécié | Ancienne API | Utiliser `retries={'output': N}` ou `retries=N` |
 | L'agent ne voit pas les dépendances | `deps` non passé à `run_sync`, ou `deps_type` absent | Déclarer `deps_type` et passer `deps=` à chaque exécution |
 | Le modèle boucle sur le même outil | Modèle faible en function calling | Choisir un modèle solide (`qwen2.5`) ; relire sa documentation |
