@@ -24,7 +24,9 @@
 - [[Environnements — Index des fiches]] ← Conda, Jupyter — gérer son espace de travail Python
 - [[tqdm — Index des fiches]]
 - [[AST Python — Index des fiches]]
-- [[fire — Index des fiches]]
+- [[fire — Index des fiches]] ← CLI par inspection de signature
+- [[click — Index des fiches]] ← CLI par déclaration explicite — alternative à fire
+- [[Rich & Textual — Index des fiches]] ← sortie terminal stylisée (Rich) et interfaces interactives (Textual)
 - [[Regex — Index des fiches]] ← expressions régulières, module `re` (compétence transverse, pas propre à Python)
 
 ### Frameworks
