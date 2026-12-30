@@ -4,7 +4,7 @@
 
 Modules absents référencés dans des fiches existantes ou représentant une continuation naturelle des parcours couverts. Classés par impact sur la navigation et la compréhension.
 
-**État du vault au 2026-12-28 :** 1001 notes — Python (221), IA (191), DevOps (145), BDD (111), C++ (107), C (67), Algo (55), Blockchain (38), Math (29), ML (15), Linux (9), Regex (8)
+**État du vault au 2026-12-28 :** 1013 notes — Python (233), IA (191), DevOps (145), BDD (111), C++ (107), C (67), Algo (55), Blockchain (38), Math (29), ML (15), Linux (9), Regex (8)
 
 > [!info] Mise à jour majeure
 > Le vault a beaucoup grossi depuis le dernier état des lieux (2026-07-02, 357 fiches) : domaine `cpp/` créé et achevé (70 fiches, 10 modules dont [[STL Conteneurs 08 — Combiner des hachages (hash_combine)]] ajoutée après coup), domaine `linux/` démarré, domaine `bdd/` créé de toutes pièces, `devops/` étendu (documentation, transfert-fichiers, serveurs web), `ia/` fortement enrichi (LiteLLM, Ollama, PydanticAI, Qdrant, MCP, DSPy, constrained decoding...). Ce fichier a été entièrement revérifié par scan des liens morts et des mentions `[[Manques]]` réelles plutôt que remis à jour à la main.
@@ -17,7 +17,7 @@ Modules absents référencés dans des fiches existantes ou représentant une co
 >
 > **2026-12-26 (suite au traitement du fichier `lien`) :** fiche [[Bases Python 11 — Gestionnaires de contexte (context managers)]] ajoutée dans `python/bases` (seul manque réel sur 19 liens vérifiés) ; fiche [[Bases Python 12 — Pattern matching (match-case)]] ajoutée dans `python/bases` ; nouveau module [[Stdlib Pratique — Index des fiches]] dans `python/` créé puis complété en une seule session (8 fiches — fichiers, pathlib, JSON, YAML, logging, datetime, requests, Jinja). Les trois derniers manques identifiés (`datetime`, `requests`, `jinja`) ont été traités juste après leur ajout en P4.
 >
-> **2026-12-27/28 :** nouveaux modules [[Outillage Python — Index des fiches]] (venv, pyenv, pipx, Poetry, uv, Ruff, packaging, Conda), [[click — Index des fiches]] et [[Rich & Textual — Index des fiches]] ; `ml/supervise` complété (évaluation, k-NN, arbres & forêts, Pièges classiques) ; `dev/regex` complété (fiches 04-05, Pièges classiques). Regroupements revus : `requests` et Jinja sortis de Stdlib Pratique en modules dédiés ([[requests — Index des fiches]], [[Jinja — Index des fiches]]), `python/environnements/` dissous (Conda → Outillage 09, nouveau module [[Jupyter — Index des fiches]]), prompting sorti de la racine `ia/` ([[Prompting — Index des fiches]]), fiches PydanticAI renumérotées à partir de 01.
+> **2026-12-27/28 :** nouveaux modules [[Outillage Python — Index des fiches]] (venv, pyenv, pipx, Poetry, uv, Ruff, packaging, Conda), [[click — Index des fiches]] et [[Rich & Textual — Index des fiches]] ; `ml/supervise` complété (évaluation, k-NN, arbres & forêts, Pièges classiques) ; `dev/regex` complété (fiches 04-05, Pièges classiques). Regroupements revus : `requests` et Jinja sortis de Stdlib Pratique en modules dédiés ([[requests — Index des fiches]], [[Jinja — Index des fiches]]), `python/environnements/` dissous (Conda → Outillage 09, nouveau module [[Jupyter — Index des fiches]]), prompting sorti de la racine `ia/` ([[Prompting — Index des fiches]]), fiches PydanticAI renumérotées à partir de 01. Le même jour, nouveau module [[FastAPI — Index des fiches]] (9 fiches, lien `lien` + doc officielle) : comble l'ancien manque P2 FastAPI (3 liens morts, 3 mentions).
 
 ---
 
@@ -25,17 +25,11 @@ Modules absents référencés dans des fiches existantes ou représentant une co
 
 Wikilinks qui pointent vers une note inexistante, présents dans au moins une fiche réelle (hors template et exemples de code).
 
-### FastAPI
-- **Liens morts dans :** Docker — Index (`[[Docker — Index des fiches]]`) ; Pydantic — Index ; Typing — Index des fiches
-- **Mentions via `[[Manques]]` dans :** asyncio — Index ; Déco — Index ; Secrets — Index (devops)
-- **Contenu attendu :** routing ASGI, path/query params, request body (Pydantic), réponses typées, middleware, dépendances (`Depends`), authentification JWT, `HTTPException`, background tasks, lifespan
-- **Parcours :** Typing → Pydantic → asyncio → **FastAPI** → SQLAlchemy → Secrets (intégration dans une app déployée)
-
 ### SQLAlchemy
 - **Lien mort dans :** Pydantic — Index (`[[SQLAlchemy — Index des fiches]]`)
 - **Mentions via `[[Manques]]` dans :** SQL — Index (bdd) ; BDD — Home
 - **Contenu attendu :** modèles ORM (`DeclarativeBase`), sessions (`Session`, `AsyncSession`), requêtes (`select`, `where`, `join`), relations (`relationship`), migrations Alembic, intégration async
-- **Parcours :** Bases Python → OOP → **SQLAlchemy** → Pydantic 14 (déjà couvre Pydantic+SQLAlchemy en aperçu) → FastAPI
+- **Parcours :** Bases Python → OOP → **SQLAlchemy** → Pydantic 14 (déjà couvre Pydantic+SQLAlchemy en aperçu) → [[FastAPI — Index des fiches]] (FastAPI couvert depuis le 2026-12-28 ; [[FastAPI 05 — Dépendances]] montre déjà le motif de session avec SQLModel)
 - **Note :** [[Pydantic 14 — Pydantic + SQLAlchemy ORM]] couvre déjà l'intégration cross-outil — seul le module SQLAlchemy autonome (ORM pur) manque encore.
 
 ### Domaine Linux — modules hors Operations
@@ -156,7 +150,6 @@ Guides annoncés par une source mais non couverts, cités dans une seule fiche �
 
 | Module | Priorité | Signal |
 |---|---|---|
-| FastAPI | 🟠 P2 | 3 liens morts + 3 mentions |
 | SQLAlchemy | 🟠 P2 | 1 lien mort + 2 mentions |
 | Domaine Linux (hors Operations) | 🟠 P2 | 21 liens morts (Linux — Home) |
 | stdatomic C11 | 🟠 P2 | 1 lien mort |

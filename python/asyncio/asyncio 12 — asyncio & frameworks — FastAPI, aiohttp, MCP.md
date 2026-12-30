@@ -162,3 +162,8 @@ async def db_example() -> None:
 ✅ Timeouts sur toutes les opérations réseau
 ✅ Lifespan FastAPI pour gérer startup/shutdown proprement
 ```
+
+## Prérequis & suite
+
+- [[asyncio — Index des fiches]] ← retour à l'index du module
+- [[FastAPI — Index des fiches]] ← module dédié : FastAPI de bout en bout

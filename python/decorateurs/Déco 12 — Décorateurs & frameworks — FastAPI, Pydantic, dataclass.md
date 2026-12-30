@@ -132,3 +132,8 @@ User(name="Alice", age="trente") # ❌ ValidationError
 > `@dataclass` Pydantic = syntaxe dataclass + validation Pydantic.
 > `BaseModel` = plus de fonctionnalités (model_dump, model_validate, alias...).
 > Utiliser `BaseModel` pour les APIs, `@dataclass` Pydantic pour les structures de données internes.
+
+## Prérequis & suite
+
+- [[Déco — Index des fiches]] ← retour à l'index du module
+- [[FastAPI — Index des fiches]] ← module dédié : FastAPI de bout en bout

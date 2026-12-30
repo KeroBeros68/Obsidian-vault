@@ -31,5 +31,5 @@
 ## Prérequis & suite
 
 - [[Pydantic — Index des fiches]] ← suite logique
-- [[FastAPI — Index des fiches]] ← suite logique — non couvert, voir [[Manques]]
+- [[FastAPI — Index des fiches]] ← suite logique : les annotations pilotent validation et documentation
 - [[Python — Home]] ← retour module Python

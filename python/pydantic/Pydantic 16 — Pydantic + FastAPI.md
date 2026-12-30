@@ -85,3 +85,8 @@ def get_user(id: int): ...
 > [!tip] Séparer Input / Output Toujours au moins 2 modèles par ressource REST : `UserCreate` (avec password) et `UserOut` (sans password, avec id). → évite les fuites de données sensibles.
 
 > [!warning] ValidationError dans FastAPI FastAPI intercepte les `ValidationError` → `422 Unprocessable Entity` automatiquement. Pas besoin de try/except dans les routes pour la validation des corps de requête.
+
+## Prérequis & suite
+
+- [[Pydantic — Index des fiches]] ← retour à l'index du module
+- [[FastAPI — Index des fiches]] ← module dédié : FastAPI de bout en bout

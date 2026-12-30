@@ -41,5 +41,5 @@ Générateurs 06 → asyncio 01-02-03 → asyncio 04-05 → asyncio 06-07
 - [[Déco — Index des fiches]] ← prérequis : décorateurs async courants
 - [[MCP — Index des fiches]] ← débloqué (serveurs/clients MCP async)
 - [[Agents 07 — LangChain et LangGraph]] ← débloqué (agents async)
-- [[Manques]] ← FastAPI (non couvert) — débloqué (ASGI, routes async)
+- [[FastAPI — Index des fiches]] ← suite : API web ASGI, routes `async def`
 - [[Python — Home]] ← retour module Python

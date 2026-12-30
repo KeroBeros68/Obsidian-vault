@@ -38,6 +38,6 @@
 - [[Conteneurs — Moteurs]] ← prérequis (pourquoi Docker plutôt que Podman/containerd/LXC)
 - [[DevOps — Home]] ← retour à l'accueil DevOps
 - [[Home]] ← retour à l'accueil du vault
-- [[FastAPI — Index des fiches]] ← prérequis applicatif naturel — non couvert, voir [[Manques]]
+- [[FastAPI — Index des fiches]] ← prérequis applicatif naturel (voir [[FastAPI 09 — Configuration & déploiement]] pour son Dockerfile)
 - [[Secrets — Index des fiches]] ← suite logique (approfondit Docker 07 Secrets Compose et Docker 08 Sécurité)
 - [[Manques]] ← Kubernetes (P4, non couvert)

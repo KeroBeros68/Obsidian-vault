@@ -34,6 +34,7 @@
 ### Frameworks
 
 - [[Pydantic — Index des fiches]]
+- [[FastAPI — Index des fiches]] ← API web : routes, validation, dépendances, authentification JWT, déploiement
 
 ## Parcours recommandés
 

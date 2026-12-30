@@ -27,4 +27,5 @@
 - [[DevOps — Home]] ← retour à l'accueil DevOps
 - [[Home]] ← retour à l'accueil du vault
 - [[Docker — Index des fiches]] ← prérequis (Docker 07 Secrets Compose, Docker 08 Sécurité des conteneurs)
-- [[Manques]] ← FastAPI (P2, non couvert) : intégration dans une app déployée · CI/CD (P4, non couvert) : suite logique après ce module
+- [[FastAPI 09 — Configuration & déploiement]] ← application : lire ses secrets avec pydantic-settings
+- [[Manques]] ← CI/CD (P4, non couvert) : suite logique après ce module
