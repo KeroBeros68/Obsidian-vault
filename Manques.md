@@ -4,7 +4,7 @@
 
 Modules absents référencés dans des fiches existantes ou représentant une continuation naturelle des parcours couverts. Classés par impact sur la navigation et la compréhension.
 
-**État du vault au 2026-12-28 :** 1013 notes — Python (233), IA (191), DevOps (145), BDD (111), C++ (107), C (67), Algo (55), Blockchain (38), Math (29), ML (15), Linux (9), Regex (8)
+**État du vault au 2026-12-30 :** 1030 notes — Python (233), IA (191), DevOps (162), BDD (111), C++ (107), C (67), Algo (55), Blockchain (38), Math (29), ML (15), Linux (9), Regex (8)
 
 > [!info] Mise à jour majeure
 > Le vault a beaucoup grossi depuis le dernier état des lieux (2026-07-02, 357 fiches) : domaine `cpp/` créé et achevé (70 fiches, 10 modules dont [[STL Conteneurs 08 — Combiner des hachages (hash_combine)]] ajoutée après coup), domaine `linux/` démarré, domaine `bdd/` créé de toutes pièces, `devops/` étendu (documentation, transfert-fichiers, serveurs web), `ia/` fortement enrichi (LiteLLM, Ollama, PydanticAI, Qdrant, MCP, DSPy, constrained decoding...). Ce fichier a été entièrement revérifié par scan des liens morts et des mentions `[[Manques]]` réelles plutôt que remis à jour à la main.
@@ -18,6 +18,8 @@ Modules absents référencés dans des fiches existantes ou représentant une co
 > **2026-12-26 (suite au traitement du fichier `lien`) :** fiche [[Bases Python 11 — Gestionnaires de contexte (context managers)]] ajoutée dans `python/bases` (seul manque réel sur 19 liens vérifiés) ; fiche [[Bases Python 12 — Pattern matching (match-case)]] ajoutée dans `python/bases` ; nouveau module [[Stdlib Pratique — Index des fiches]] dans `python/` créé puis complété en une seule session (8 fiches — fichiers, pathlib, JSON, YAML, logging, datetime, requests, Jinja). Les trois derniers manques identifiés (`datetime`, `requests`, `jinja`) ont été traités juste après leur ajout en P4.
 >
 > **2026-12-27/28 :** nouveaux modules [[Outillage Python — Index des fiches]] (venv, pyenv, pipx, Poetry, uv, Ruff, packaging, Conda), [[click — Index des fiches]] et [[Rich & Textual — Index des fiches]] ; `ml/supervise` complété (évaluation, k-NN, arbres & forêts, Pièges classiques) ; `dev/regex` complété (fiches 04-05, Pièges classiques). Regroupements revus : `requests` et Jinja sortis de Stdlib Pratique en modules dédiés ([[requests — Index des fiches]], [[Jinja — Index des fiches]]), `python/environnements/` dissous (Conda → Outillage 09, nouveau module [[Jupyter — Index des fiches]]), prompting sorti de la racine `ia/` ([[Prompting — Index des fiches]]), fiches PydanticAI renumérotées à partir de 01. Le même jour, nouveau module [[FastAPI — Index des fiches]] (9 fiches, lien `lien` + doc officielle) : comble l'ancien manque P2 FastAPI (3 liens morts, 3 mentions).
+>
+> **2026-12-30 :** nouvelle catégorie Virtualisation dans `devops/proxmox/` : [[Proxmox VE — Index des fiches]] (8 fiches) et [[PBS — Index des fiches]] (3 fiches), d’après la documentation officielle Proxmox.
 
 ---
 
@@ -139,6 +141,8 @@ Guides annoncés par une source mais non couverts, cités dans une seule fiche �
 | **I/O fichiers en C (`FILE*`)** | Aucune mention active actuellement | `fopen`/`fclose`, `fread`/`fwrite`, `FILE*` vs `int fd` |
 | **Calcul différentiel** | Aucune mention active actuellement | Dérivées, gradient, jacobien — prérequis `ml/deep-learning` |
 | **AST Python — usages avancés** | AST Python — Index (module à une seule fiche) | `ast.walk`, `NodeTransformer` appliqué (réécriture de code, codemods), écrire un petit linter maison — lien naturel avec [[Outillage Python 07 — Ruff]] |
+| **Proxmox VE — HA, Ceph, SDN** | Proxmox VE — Index | Gestionnaire de haute disponibilité (groupes, fencing), stockage distribué Ceph, réseaux définis par logiciel (SDN, VNet) — exigent au moins 3 nœuds |
+| **PBS — hors site & au-delà des VM** | PBS — Index | Remotes et tâches de synchronisation (pull/push), sauvegarde sur bande, `proxmox-backup-client` pour hôtes physiques, protection anti-rançongiciel |
 | **Simplex / Value / Worley noise** | Bruit Procédural — Index | Alternatives au bruit de Perlin, citées en aperçu dans [[Bruit Procédural 01 — Perlin Noise]] |
 | **Équations polynomiales — degré ≥ 3** | Équations polynomiales — Index ; Équations polynomiales 02 | Résolution par factorisation (racine évidente, division polynomiale), motivée par le bonus du repo `42-ComputorV1` |
 | **Nombres complexes — arithmétique générale** | Équations polynomiales — Index ; Équations polynomiales 02 | Forme algébrique/trigonométrique, module/argument, opérations — ici seule la racine carrée d'un négatif est introduite, pas l'arithmétique complexe complète |
@@ -177,6 +181,8 @@ Guides annoncés par une source mais non couverts, cités dans une seule fiche �
 | I/O fichiers en C | 🔵 P4 | Aucune mention active |
 | Calcul différentiel | 🔵 P4 | Aucune mention active |
 | AST Python — usages avancés | 🔵 P4 | Module à une seule fiche (AST Python — Index) |
+| Proxmox VE — HA, Ceph, SDN | 🔵 P4 | 1 mention (Proxmox VE — Index) |
+| PBS — hors site & au-delà des VM | 🔵 P4 | 1 mention (PBS — Index) |
 | Simplex / Value / Worley noise | 🔵 P4 | Cités en aperçu dans Bruit Procédural 01 |
 | Équations polynomiales — degré ≥ 3 | 🔵 P4 | 2 mentions (Équations polynomiales — Index, fiche 02) |
 | Nombres complexes — arithmétique générale | 🔵 P4 | 2 mentions (Équations polynomiales — Index, fiche 02) |

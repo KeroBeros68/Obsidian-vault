@@ -16,6 +16,11 @@
 - [[Docker — Index des fiches]]
 - [[Builders — Index des fiches]] ← outils de build d'images (BuildKit, Buildah, Kaniko, Buildpacks, Bake)
 
+### Virtualisation
+
+- [[Proxmox VE — Index des fiches]] ← hyperviseur : VM KVM, conteneurs LXC, stockage, cluster & quorum, pare-feu, sauvegardes vzdump
+- [[PBS — Index des fiches]] ← Proxmox Backup Server : déduplication, datastores, prune/GC/verify, jetons & ACL
+
 ### Serveurs web
 
 - [[Serveurs Web — Choisir son serveur]] ← Nginx vs Apache vs Caddy
@@ -48,6 +53,7 @@ Serveurs web : Nginx 00 → 01 → 02 → 03 → 04 → 05 → 06 → 07 → 10 
 Sécurité    : Docker 08 → 11 → Secrets 01 → 02 → 03 → 04 → 05 → 06
 Documentation : Documentation 01 → 02 → 03 → 04 → 05 → 06 → 07
 Transfert de fichiers : FTP 00 → 01 → 02 → 03 → 04 → 05 → 06 → 07, Pure-FTPd 00 → 01 → 02 → 03 → 04 → 05 → 06 → 07 → 08 (prérequis : FTP — Index des fiches)
+Virtualisation : Proxmox VE 01 → 02 → 03 → 04 → 05 → 06 → 07 → 08 → PBS 01 → 02 → 03
 Déploiement : Bash → Docker → Nginx → FastAPI → Kubernetes (manquant)
 ```
 
