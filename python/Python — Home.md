@@ -35,6 +35,7 @@
 
 - [[Pydantic — Index des fiches]]
 - [[FastAPI — Index des fiches]] ← API web : routes, validation, dépendances, authentification JWT, déploiement
+- [[Connexion — Index des fiches]] ← API web spec-first : routage et validation pilotés par un fichier OpenAPI — alternative à FastAPI
 - [[SQLAlchemy — Index des fiches]] ← ORM : modèles, sessions, relations, N+1, async, migrations Alembic
 
 ## Parcours recommandés
@@ -42,6 +43,7 @@
 ```
 Langage   : Bases → OOP → Générateurs → Typing → Décorateurs → asyncio → Pydantic → FastAPI
                                                                                     → SQLAlchemy
+                                                                                    → Connexion (spec-first)
 
 Données   : Bases → NumPy → Pandas → Matplotlib / Seaborn
 

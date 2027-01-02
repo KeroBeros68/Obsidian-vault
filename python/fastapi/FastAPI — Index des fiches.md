@@ -36,4 +36,5 @@
 - [[Docker — Index des fiches]] ← suite : conteneuriser l'API
 - [[Secrets — Index des fiches]] ← suite : secrets d'une application déployée
 - [[SQLAlchemy — Index des fiches]] ← suite : base de données relationnelle (session par requête, async)
+- [[Connexion — Index des fiches]] ← alternative spec-first : l'API pilotée par le fichier OpenAPI
 - [[Python — Home]] ← retour domaine Python

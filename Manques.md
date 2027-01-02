@@ -4,7 +4,7 @@
 
 Modules absents référencés dans des fiches existantes ou représentant une continuation naturelle des parcours couverts. Classés par impact sur la navigation et la compréhension.
 
-**État du vault au 2027-01-02 :** 1042 notes — Python (245), IA (191), DevOps (162), BDD (111), C++ (107), C (67), Algo (55), Blockchain (38), Math (29), ML (15), Linux (9), Regex (8)
+**État du vault au 2027-01-02 :** 1048 notes — Python (251), IA (191), DevOps (162), BDD (111), C++ (107), C (67), Algo (55), Blockchain (38), Math (29), ML (15), Linux (9), Regex (8)
 
 > [!info] Mise à jour majeure
 > Le vault a beaucoup grossi depuis le dernier état des lieux (2026-07-02, 357 fiches) : domaine `cpp/` créé et achevé (70 fiches, 10 modules dont [[STL Conteneurs 08 — Combiner des hachages (hash_combine)]] ajoutée après coup), domaine `linux/` démarré, domaine `bdd/` créé de toutes pièces, `devops/` étendu (documentation, transfert-fichiers, serveurs web), `ia/` fortement enrichi (LiteLLM, Ollama, PydanticAI, Qdrant, MCP, DSPy, constrained decoding...). Ce fichier a été entièrement revérifié par scan des liens morts et des mentions `[[Manques]]` réelles plutôt que remis à jour à la main.
@@ -21,7 +21,7 @@ Modules absents référencés dans des fiches existantes ou représentant une co
 >
 > **2026-12-30 :** nouvelle catégorie Virtualisation dans `devops/proxmox/` : [[Proxmox VE — Index des fiches]] (8 fiches) et [[PBS — Index des fiches]] (3 fiches), d’après la documentation officielle Proxmox.
 >
-> **2027-01-02 (suite au traitement du fichier `lien`) :** nouveau module [[SQLAlchemy — Index des fiches]] (8 fiches — modèles 2.0, sessions, CRUD, relations, N+1, async, Alembic) : comble l'ancien manque P2 SQLAlchemy (1 lien mort, 2 mentions).
+> **2027-01-02 (suite au traitement du fichier `lien`) :** nouveaux modules [[SQLAlchemy — Index des fiches]] (8 fiches — modèles 2.0, sessions, CRUD, relations, N+1, async, Alembic) : comble l'ancien manque P2 SQLAlchemy (1 lien mort, 2 mentions) ; et [[Connexion — Index des fiches]] (4 fiches — API spec-first à partir d'OpenAPI, validation, sécurité JWT).
 
 ---
 
