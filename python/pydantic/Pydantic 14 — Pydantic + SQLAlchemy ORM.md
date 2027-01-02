@@ -92,4 +92,4 @@ def update_item(id: int, patch: ItemUpdate, db: Session = Depends(get_db)):
     return ItemOut.model_validate(db_item)
 ```
 
-> [!warning] Lazy loading et session fermée Si la session SQLAlchemy est fermée quand Pydantic accède à une relation → `DetachedInstanceError`. Toujours charger en eager avec `joinedload()` ou `selectinload()`.
+> [!warning] Lazy loading et session fermée Si la session SQLAlchemy est fermée quand Pydantic accède à une relation → `DetachedInstanceError`. Toujours charger en eager avec `joinedload()` ou `selectinload()`. Voir [[SQLAlchemy 06 — Chargement des relations & N+1]].

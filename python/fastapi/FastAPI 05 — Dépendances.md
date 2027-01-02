@@ -114,6 +114,7 @@ Le remplacement s'applique partout où la dépendance est utilisée : c'est ce q
 - [[FastAPI — Index des fiches]] ← retour à l'index du module
 - [[FastAPI 04 — Erreurs & codes HTTP]] ← fiche précédente du module
 - [[Générateurs 03 — Fonctions génératrices & yield]] ← prérequis : comprendre `yield`
+- [[SQLAlchemy 03 — Engine & sessions]] ← la session injectée ici : commit, expiration, une session par requête
 - [[FastAPI 06 — Structurer une application]] ← suite
 
 Sources : [FastAPI — Dependencies](https://fastapi.tiangolo.com/tutorial/dependencies/) · [Dependencies with yield](https://fastapi.tiangolo.com/tutorial/dependencies/dependencies-with-yield/) · [Testing Dependencies with Overrides](https://fastapi.tiangolo.com/advanced/testing-dependencies/)

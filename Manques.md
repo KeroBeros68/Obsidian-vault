@@ -4,7 +4,7 @@
 
 Modules absents référencés dans des fiches existantes ou représentant une continuation naturelle des parcours couverts. Classés par impact sur la navigation et la compréhension.
 
-**État du vault au 2026-12-30 :** 1030 notes — Python (233), IA (191), DevOps (162), BDD (111), C++ (107), C (67), Algo (55), Blockchain (38), Math (29), ML (15), Linux (9), Regex (8)
+**État du vault au 2027-01-02 :** 1042 notes — Python (245), IA (191), DevOps (162), BDD (111), C++ (107), C (67), Algo (55), Blockchain (38), Math (29), ML (15), Linux (9), Regex (8)
 
 > [!info] Mise à jour majeure
 > Le vault a beaucoup grossi depuis le dernier état des lieux (2026-07-02, 357 fiches) : domaine `cpp/` créé et achevé (70 fiches, 10 modules dont [[STL Conteneurs 08 — Combiner des hachages (hash_combine)]] ajoutée après coup), domaine `linux/` démarré, domaine `bdd/` créé de toutes pièces, `devops/` étendu (documentation, transfert-fichiers, serveurs web), `ia/` fortement enrichi (LiteLLM, Ollama, PydanticAI, Qdrant, MCP, DSPy, constrained decoding...). Ce fichier a été entièrement revérifié par scan des liens morts et des mentions `[[Manques]]` réelles plutôt que remis à jour à la main.
@@ -20,19 +20,14 @@ Modules absents référencés dans des fiches existantes ou représentant une co
 > **2026-12-27/28 :** nouveaux modules [[Outillage Python — Index des fiches]] (venv, pyenv, pipx, Poetry, uv, Ruff, packaging, Conda), [[click — Index des fiches]] et [[Rich & Textual — Index des fiches]] ; `ml/supervise` complété (évaluation, k-NN, arbres & forêts, Pièges classiques) ; `dev/regex` complété (fiches 04-05, Pièges classiques). Regroupements revus : `requests` et Jinja sortis de Stdlib Pratique en modules dédiés ([[requests — Index des fiches]], [[Jinja — Index des fiches]]), `python/environnements/` dissous (Conda → Outillage 09, nouveau module [[Jupyter — Index des fiches]]), prompting sorti de la racine `ia/` ([[Prompting — Index des fiches]]), fiches PydanticAI renumérotées à partir de 01. Le même jour, nouveau module [[FastAPI — Index des fiches]] (9 fiches, lien `lien` + doc officielle) : comble l'ancien manque P2 FastAPI (3 liens morts, 3 mentions).
 >
 > **2026-12-30 :** nouvelle catégorie Virtualisation dans `devops/proxmox/` : [[Proxmox VE — Index des fiches]] (8 fiches) et [[PBS — Index des fiches]] (3 fiches), d’après la documentation officielle Proxmox.
+>
+> **2027-01-02 (suite au traitement du fichier `lien`) :** nouveau module [[SQLAlchemy — Index des fiches]] (8 fiches — modèles 2.0, sessions, CRUD, relations, N+1, async, Alembic) : comble l'ancien manque P2 SQLAlchemy (1 lien mort, 2 mentions).
 
 ---
 
 ## Priorité 2 — Liens morts actifs
 
 Wikilinks qui pointent vers une note inexistante, présents dans au moins une fiche réelle (hors template et exemples de code).
-
-### SQLAlchemy
-- **Lien mort dans :** Pydantic — Index (`[[SQLAlchemy — Index des fiches]]`)
-- **Mentions via `[[Manques]]` dans :** SQL — Index (bdd) ; BDD — Home
-- **Contenu attendu :** modèles ORM (`DeclarativeBase`), sessions (`Session`, `AsyncSession`), requêtes (`select`, `where`, `join`), relations (`relationship`), migrations Alembic, intégration async
-- **Parcours :** Bases Python → OOP → **SQLAlchemy** → Pydantic 14 (déjà couvre Pydantic+SQLAlchemy en aperçu) → [[FastAPI — Index des fiches]] (FastAPI couvert depuis le 2026-12-28 ; [[FastAPI 05 — Dépendances]] montre déjà le motif de session avec SQLModel)
-- **Note :** [[Pydantic 14 — Pydantic + SQLAlchemy ORM]] couvre déjà l'intégration cross-outil — seul le module SQLAlchemy autonome (ORM pur) manque encore.
 
 ### Domaine Linux — modules hors Operations
 - **Liens morts dans :** [[Linux — Home]] uniquement (21 liens : toutes les sous-catégories du domaine sauf Operations, qui est terminé)
@@ -86,7 +81,7 @@ Pas de lien mort littéral, mais mentionnées via `[[Manques]]` dans plusieurs f
 ### PostgreSQL
 - **Mentionné via `[[Manques]]` dans (2) :** BDD — Home ; SQLite — Index
 - **Contexte :** SQLite est couvert, PostgreSQL cité comme alternative de migration par la source
-- **Parcours :** SQLite → **PostgreSQL** → SQLAlchemy
+- **Parcours :** SQLite → **PostgreSQL** → [[SQLAlchemy — Index des fiches]] (pilote `psycopg`, par défaut depuis SQLAlchemy 2.1)
 
 ### MongoDB
 - **Mentionné via `[[Manques]]` dans :** BDD — Home
@@ -154,7 +149,6 @@ Guides annoncés par une source mais non couverts, cités dans une seule fiche �
 
 | Module | Priorité | Signal |
 |---|---|---|
-| SQLAlchemy | 🟠 P2 | 1 lien mort + 2 mentions |
 | Domaine Linux (hors Operations) | 🟠 P2 | 21 liens morts (Linux — Home) |
 | stdatomic C11 | 🟠 P2 | 1 lien mort |
 | Kernel Linux — Synchronisation | 🟠 P2 | 1 lien mort |

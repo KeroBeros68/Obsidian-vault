@@ -35,5 +35,5 @@
 - [[asyncio — Index des fiches]] ← prérequis : `async def`, boucle d'événements
 - [[Docker — Index des fiches]] ← suite : conteneuriser l'API
 - [[Secrets — Index des fiches]] ← suite : secrets d'une application déployée
-- [[Manques]] → SQLAlchemy (ORM autonome) — suite naturelle non couverte
+- [[SQLAlchemy — Index des fiches]] ← suite : base de données relationnelle (session par requête, async)
 - [[Python — Home]] ← retour domaine Python

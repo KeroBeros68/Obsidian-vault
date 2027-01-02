@@ -46,4 +46,5 @@ Adminer      : Adminer 00 → 01 → 02 → 03 → 04 → 05 → 06
 
 - [[Home]] ← retour accueil
 - [[Pandas — Index des fiches]] ← suite logique côté SQL (opérations similaires : groupby, merge, agg)
-- [[Manques]] ← SQLAlchemy (ORM Python sur SQL, non couvert), PostgreSQL (alternative de migration à SQLite, non couvert), MongoDB (non couvert), phpMyAdmin & pgAdmin (comparés à Adminer mais non couverts en détail)
+- [[SQLAlchemy — Index des fiches]] ← ORM Python sur SQL (module dans `python/`)
+- [[Manques]] ← PostgreSQL (alternative de migration à SQLite, non couvert), MongoDB (non couvert), phpMyAdmin & pgAdmin (comparés à Adminer mais non couverts en détail)

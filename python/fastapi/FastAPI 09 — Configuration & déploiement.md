@@ -98,6 +98,6 @@ Configuration côté proxy : [[Nginx 10 — Reverse proxy HTTP & WebSockets]] ou
 - [[Pydantic 13 — pydantic-settings & config d'app]] ← prérequis : `BaseSettings`
 - [[Docker 03 — Dockerfile]] ← prérequis : écrire une image
 - [[Secrets — Index des fiches]] ← suite : gérer les secrets d'une application déployée
-- [[Manques]] → SQLAlchemy (ORM autonome) — suite naturelle non couverte
+- [[SQLAlchemy 08 — Migrations avec Alembic]] ← suite : appliquer les migrations au déploiement
 
 Sources : [FastAPI — Settings and Environment Variables](https://fastapi.tiangolo.com/advanced/settings/) · [Server Workers](https://fastapi.tiangolo.com/deployment/server-workers/) · [FastAPI in Containers - Docker](https://fastapi.tiangolo.com/deployment/docker/)

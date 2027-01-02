@@ -35,6 +35,7 @@
 
 - [[Pydantic — Index des fiches]]
 - [[FastAPI — Index des fiches]] ← API web : routes, validation, dépendances, authentification JWT, déploiement
+- [[SQLAlchemy — Index des fiches]] ← ORM : modèles, sessions, relations, N+1, async, migrations Alembic
 
 ## Parcours recommandés
 
