@@ -71,6 +71,33 @@ with sqlite3.connect("alertes.db") as conn:
 > conn.execute("SELECT * FROM serveurs WHERE hostname = ?", (user_input,))
 > ```
 
+## Clés étrangères : désactivées par défaut
+
+SQLite accepte la syntaxe `REFERENCES ... ON DELETE CASCADE`, mais **n'applique pas** les clés étrangères tant qu'on ne l'a pas demandé. Sans activation, on peut insérer une ligne qui pointe vers un parent inexistant, et supprimer un parent ne supprime pas ses enfants : aucune erreur ne signale le problème.
+
+```python
+import sqlite3
+
+with sqlite3.connect("inventaire.db") as conn:
+    conn.execute("PRAGMA foreign_keys = ON")      # à chaque connexion
+    conn.execute("""
+        CREATE TABLE IF NOT EXISTS disques (
+            id INTEGER PRIMARY KEY,
+            serveur_id INTEGER NOT NULL REFERENCES serveurs(id) ON DELETE CASCADE,
+            taille_go INTEGER NOT NULL
+        )
+    """)
+    conn.execute("INSERT INTO disques (serveur_id, taille_go) VALUES (?, ?)", (9999, 500))
+    # sqlite3.IntegrityError: FOREIGN KEY constraint failed  ← sans le PRAGMA, la ligne serait insérée
+```
+
+- Le réglage vaut pour **une connexion**, pas pour le fichier : il n'est pas enregistré dans la base et doit être exécuté à chaque `connect()`.
+- Il est sans effet à l'intérieur d'une transaction ouverte : l'exécuter juste après la connexion, avant toute écriture.
+- `PRAGMA foreign_keys;` renvoie `1` si l'application est active, `0` sinon.
+- Sur une base remplie sans contrôle, `PRAGMA foreign_key_check;` liste les lignes qui violent déjà une contrainte.
+
+Avec un ORM qui ouvre plusieurs connexions, le `PRAGMA` doit être exécuté à l'ouverture de chacune : voir [[SQLAlchemy 05 — Relations]] pour la version SQLAlchemy.
+
 ## Pour aller plus loin
 
 Le fonctionnement du fichier sous-jacent (verrous, mode WAL pour la concurrence de lecture) est détaillé dans [[SQLite 03 — Verrous, journalisation & mode WAL]].

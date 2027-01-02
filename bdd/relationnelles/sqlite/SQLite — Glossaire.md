@@ -9,6 +9,7 @@
 | **Commande dot** | Commande d'administration de la CLI `sqlite3` commençant par `.` (`.tables`, `.schema`, `.mode`, `.dump`, `.backup`), non exécutée par le moteur SQL. |
 | **Journal rollback** | Mécanisme de journalisation par défaut : copie des pages modifiées dans un fichier `.db-journal` avant écriture, pour permettre un retour en arrière en cas de crash — bloque aussi les lectures pendant une écriture. |
 | **`json_extract()`** | Fonction SQL extrayant une valeur d'un champ JSON stocké en texte, via un chemin de type `$.champ`. |
+| **`PRAGMA foreign_keys`** | Active (`ON`) l'application des clés étrangères, désactivée par défaut ; réglage propre à chaque connexion, à exécuter à chaque ouverture. |
 | **`PRAGMA integrity_check`** | Commande parcourant l'ensemble des pages et index pour détecter une corruption, renvoyant `ok` ou la liste des anomalies. |
 | **`PRAGMA optimize`** | Met à jour les statistiques utilisées par l'optimiseur de requêtes — à exécuter avant de fermer une connexion de longue durée. |
 | **RDBMS embarqué vs client/serveur** | Distinction structurante : SQLite (embarqué, mono-hôte, un seul écrivain) contre MySQL/PostgreSQL (serveur réseau, rôles, réplication, haute disponibilité). |

@@ -95,6 +95,18 @@ VACUUM;  -- exécuté après chaque transaction
 
 ---
 
+## 🪤 Piège 8 — Compter sur les clés étrangères sans les activer
+
+```python
+conn = sqlite3.connect("inventaire.db")
+conn.execute("DELETE FROM serveurs WHERE id = 3")   # ❌ ON DELETE CASCADE ignoré : disques orphelins
+```
+
+> [!tip] Correction
+> Exécuter `PRAGMA foreign_keys = ON` à chaque connexion, avant toute écriture. Contrôler l'existant avec `PRAGMA foreign_key_check`. Voir [[SQLite 02 — SQLite avec Python]].
+
+---
+
 ## Récapitulatif rapide
 
 | Piège | Solution |
@@ -106,3 +118,4 @@ VACUUM;  -- exécuté après chaque transaction
 | Requête SQL construite par concaténation | Toujours des paramètres liés (`?`) |
 | Fichier de base en `chmod 666`/`777` | `chmod 600` + propriétaire applicatif |
 | `VACUUM` exécuté en boucle applicative | Réserver à une tâche planifiée, utiliser `PRAGMA optimize` au besoin |
+| Clés étrangères et `ON DELETE CASCADE` ignorés | `PRAGMA foreign_keys = ON` à chaque connexion |
